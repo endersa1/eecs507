@@ -1,0 +1,708 @@
+{
+  "dataset": "dataset_20261209_212755",
+  "accepted_split": {
+    "test": 84,
+    "train": 212
+  },
+  "matched_split": {
+    "train": 211,
+    "test": 84
+  },
+  "excluded_accepted_trials": [
+    {
+      "trial_id": "T0190",
+      "attempt": 1,
+      "split": "train",
+      "reason": "SYNC fraction below 1.0",
+      "sensors": [
+        "imu"
+      ]
+    }
+  ],
+  "train_detection_windows": {
+    "punch": 262,
+    "no_punch": 396
+  },
+  "impact_time_reference": {
+    "method": "Highest 40 ms combined geophone first-difference RMS peak for singles; top two for doubles, ordered by time.",
+    "minimum_peak_separation_seconds": 0.6
+  },
+  "detection_evaluation": "Clip-level presence and candidate alarm rates in no-punch clips.",
+  "localization_evaluation": "Zone scoring at ranked reference peaks using the recorded punch count.",
+  "limitations": "Same-session evaluation. Reference peaks use the same geophone signals as the models and provide no independent timing validation. Held-steady clips are cropped after their reference peak.",
+  "variants": {
+    "geophones": {
+      "detection": {
+        "true_positive": 60,
+        "false_positive": 1,
+        "true_negative": 23,
+        "false_negative": 0,
+        "precision": 0.9836065573770492,
+        "recall": 1.0,
+        "f1": 0.9917355371900827
+      },
+      "negative_alarms": {
+        "clips": 24,
+        "clips_with_alarm": 1,
+        "alarms": 1,
+        "scan_seconds": 121.7751897,
+        "alarms_per_minute": 0.4927112012538298
+      },
+      "moving_negative_alarms": {
+        "clips": 21,
+        "clips_with_alarm": 1,
+        "alarms": 1,
+        "scan_seconds": 110.8064615,
+        "alarms_per_minute": 0.5414846678413244
+      },
+      "localization": {
+        "punches": 96,
+        "correct_punches": 64,
+        "accuracy": 0.6666666666666666,
+        "trials": 60,
+        "all_zones_correct_trials": 34,
+        "confusion_matrix": {
+          "middle_top": {
+            "middle_top": 9,
+            "middle_bottom": 0,
+            "left_top": 2,
+            "left_bottom": 2,
+            "right_top": 2,
+            "right_bottom": 1
+          },
+          "middle_bottom": {
+            "middle_top": 4,
+            "middle_bottom": 8,
+            "left_top": 0,
+            "left_bottom": 1,
+            "right_top": 0,
+            "right_bottom": 3
+          },
+          "left_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 16,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "left_bottom": {
+            "middle_top": 8,
+            "middle_bottom": 2,
+            "left_top": 2,
+            "left_bottom": 4,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "right_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 15,
+            "right_bottom": 1
+          },
+          "right_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 1,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 3,
+            "right_bottom": 12
+          }
+        }
+      },
+      "reference_peak_detection": {
+        "peaks": 96,
+        "alarms_at_reference_peaks": 96,
+        "reference_peak_recall": 1.0
+      },
+      "excess_alarms_on_punch_clips": {
+        "clips": 60,
+        "clips_with_excess": 15,
+        "minimum_false_alarms": 17
+      },
+      "recall_by_punch_phase": {
+        "single_steady": 1.0,
+        "single_release": 1.0,
+        "double": 1.0
+      },
+      "negative_alarms_by_kind": {
+        "stationary": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 10.968728200000001,
+          "alarms_per_minute": 0.0
+        },
+        "swing_decelerating_or_reversing": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 22.479978,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_gentle": {
+          "clips": 5,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 24.0490858,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_strong": {
+          "clips": 4,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 21.7898157,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_gentle": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.1594335,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_strong": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.2498815,
+          "alarms_per_minute": 0.0
+        },
+        "twist-clean": {
+          "clips": 3,
+          "clips_with_alarm": 1,
+          "alarms": 1,
+          "scan_seconds": 8.078267,
+          "alarms_per_minute": 7.427335590665671
+        }
+      },
+      "localization_by_phase": {
+        "single_steady": {
+          "punches": 12,
+          "correct_punches": 7,
+          "accuracy": 0.5833333333333334,
+          "trials": 12,
+          "all_zones_correct_trials": 7,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 1,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 1,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 1,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 1
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 1,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 1,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 1,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 1,
+              "right_bottom": 0
+            }
+          }
+        },
+        "single_release": {
+          "punches": 12,
+          "correct_punches": 11,
+          "accuracy": 0.9166666666666666,
+          "trials": 12,
+          "all_zones_correct_trials": 11,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 2,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 2,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 1,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 1,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "double": {
+          "punches": 72,
+          "correct_punches": 46,
+          "accuracy": 0.6388888888888888,
+          "trials": 36,
+          "all_zones_correct_trials": 16,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 6,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 2,
+              "right_top": 1,
+              "right_bottom": 1
+            },
+            "middle_bottom": {
+              "middle_top": 4,
+              "middle_bottom": 5,
+              "left_top": 0,
+              "left_bottom": 1,
+              "right_top": 0,
+              "right_bottom": 2
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 12,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 6,
+              "middle_bottom": 2,
+              "left_top": 2,
+              "left_bottom": 2,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 11,
+              "right_bottom": 1
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 10
+            }
+          }
+        }
+      }
+    },
+    "geophones_and_imu": {
+      "detection": {
+        "true_positive": 60,
+        "false_positive": 1,
+        "true_negative": 23,
+        "false_negative": 0,
+        "precision": 0.9836065573770492,
+        "recall": 1.0,
+        "f1": 0.9917355371900827
+      },
+      "negative_alarms": {
+        "clips": 24,
+        "clips_with_alarm": 1,
+        "alarms": 1,
+        "scan_seconds": 121.7751897,
+        "alarms_per_minute": 0.4927112012538298
+      },
+      "moving_negative_alarms": {
+        "clips": 21,
+        "clips_with_alarm": 1,
+        "alarms": 1,
+        "scan_seconds": 110.8064615,
+        "alarms_per_minute": 0.5414846678413244
+      },
+      "localization": {
+        "punches": 96,
+        "correct_punches": 93,
+        "accuracy": 0.96875,
+        "trials": 60,
+        "all_zones_correct_trials": 57,
+        "confusion_matrix": {
+          "middle_top": {
+            "middle_top": 14,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 2,
+            "right_bottom": 0
+          },
+          "middle_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 15,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 1
+          },
+          "left_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 16,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "left_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 16,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "right_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 16,
+            "right_bottom": 0
+          },
+          "right_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 16
+          }
+        }
+      },
+      "reference_peak_detection": {
+        "peaks": 96,
+        "alarms_at_reference_peaks": 96,
+        "reference_peak_recall": 1.0
+      },
+      "excess_alarms_on_punch_clips": {
+        "clips": 60,
+        "clips_with_excess": 10,
+        "minimum_false_alarms": 12
+      },
+      "recall_by_punch_phase": {
+        "single_steady": 1.0,
+        "single_release": 1.0,
+        "double": 1.0
+      },
+      "negative_alarms_by_kind": {
+        "stationary": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 10.968728200000001,
+          "alarms_per_minute": 0.0
+        },
+        "swing_decelerating_or_reversing": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 22.479978,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_gentle": {
+          "clips": 5,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 24.0490858,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_strong": {
+          "clips": 4,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 21.7898157,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_gentle": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.1594335,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_strong": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.2498815,
+          "alarms_per_minute": 0.0
+        },
+        "twist-clean": {
+          "clips": 3,
+          "clips_with_alarm": 1,
+          "alarms": 1,
+          "scan_seconds": 8.078267,
+          "alarms_per_minute": 7.427335590665671
+        }
+      },
+      "localization_by_phase": {
+        "single_steady": {
+          "punches": 12,
+          "correct_punches": 10,
+          "accuracy": 0.8333333333333334,
+          "trials": 12,
+          "all_zones_correct_trials": 10,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 1,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 1,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 1,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 1
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 2,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "single_release": {
+          "punches": 12,
+          "correct_punches": 12,
+          "accuracy": 1.0,
+          "trials": 12,
+          "all_zones_correct_trials": 12,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 2,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 2,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 2,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "double": {
+          "punches": 72,
+          "correct_punches": 71,
+          "accuracy": 0.9861111111111112,
+          "trials": 36,
+          "all_zones_correct_trials": 35,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 11,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 1,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 12,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 12,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 12,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 12,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  "held_steady_clean": {
+    "copy_directory": "held-steady-clean_20261209_212755",
+    "replaced_trials": {
+      "test": 12,
+      "train": 24
+    },
+    "feature_window_seconds_after_peak": 0.08
+  },
+  "twist_clean": {
+    "copy_directory": "twist-clean_20261209_212755",
+    "seconds_removed_from_start": 1.0,
+    "scan_start_context_seconds": 0.39,
+    "replaced_trials": {
+      "train": 7,
+      "test": 3
+    }
+  },
+  "paired_held_out_trials": {
+    "detection": {
+      "both_correct": 83,
+      "geophones_only_correct": 0,
+      "geophones_and_imu_only_correct": 0,
+      "both_wrong": 1
+    },
+    "all_zones_correct": {
+      "both_correct": 34,
+      "geophones_only_correct": 0,
+      "geophones_and_imu_only_correct": 23,
+      "both_wrong": 3
+    }
+  }
+}

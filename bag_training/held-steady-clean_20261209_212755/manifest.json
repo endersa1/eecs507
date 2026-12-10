@@ -1,0 +1,655 @@
+{
+  "label": "held-steady-clean",
+  "source_dataset": "dataset_20261209_212755",
+  "seconds_retained_after_peak": 0.1,
+  "trials": [
+    {
+      "trial_id": "T0001",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "middle_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0001_a1",
+      "peak_time_s": 2.6111709000000003,
+      "cutoff_time_s": 2.7111709000000004,
+      "original_duration_s": 3.9649939999999333,
+      "retained_samples": {
+        "g1": 1339,
+        "g2": 1341,
+        "g3": 1341,
+        "imu": 272
+      }
+    },
+    {
+      "trial_id": "T0002",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0002_a1",
+      "peak_time_s": 3.1519487,
+      "cutoff_time_s": 3.2519487000000002,
+      "original_duration_s": 4.1657950000001165,
+      "retained_samples": {
+        "g1": 1610,
+        "g2": 1611,
+        "g3": 1611,
+        "imu": 325
+      }
+    },
+    {
+      "trial_id": "T0003",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0003_a1",
+      "peak_time_s": 2.4442361999999997,
+      "cutoff_time_s": 2.5442362,
+      "original_duration_s": 3.787698999999975,
+      "retained_samples": {
+        "g1": 1262,
+        "g2": 1262,
+        "g3": 1262,
+        "imu": 254
+      }
+    },
+    {
+      "trial_id": "T0004",
+      "attempt": 2,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0004_a2",
+      "peak_time_s": 2.3115124,
+      "cutoff_time_s": 2.4115124,
+      "original_duration_s": 3.883329999999887,
+      "retained_samples": {
+        "g1": 1196,
+        "g2": 1191,
+        "g3": 1196,
+        "imu": 241
+      }
+    },
+    {
+      "trial_id": "T0005",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0005_a1",
+      "peak_time_s": 1.6657381,
+      "cutoff_time_s": 1.7657381,
+      "original_duration_s": 3.7624009999999544,
+      "retained_samples": {
+        "g1": 872,
+        "g2": 873,
+        "g3": 873,
+        "imu": 177
+      }
+    },
+    {
+      "trial_id": "T0006",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "middle_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0006_a1",
+      "peak_time_s": 2.7019179,
+      "cutoff_time_s": 2.8019179000000003,
+      "original_duration_s": 4.130902999999989,
+      "retained_samples": {
+        "g1": 1391,
+        "g2": 1384,
+        "g3": 1391,
+        "imu": 281
+      }
+    },
+    {
+      "trial_id": "T0007",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0007_a1",
+      "peak_time_s": 1.6742085,
+      "cutoff_time_s": 1.7742085,
+      "original_duration_s": 3.7801499999998214,
+      "retained_samples": {
+        "g1": 882,
+        "g2": 883,
+        "g3": 876,
+        "imu": 177
+      }
+    },
+    {
+      "trial_id": "T0008",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "middle_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0008_a1",
+      "peak_time_s": 2.5727442000000003,
+      "cutoff_time_s": 2.6727442000000003,
+      "original_duration_s": 4.00894100000005,
+      "retained_samples": {
+        "g1": 1322,
+        "g2": 1321,
+        "g3": 1320,
+        "imu": 267
+      }
+    },
+    {
+      "trial_id": "T0009",
+      "attempt": 2,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0009_a2",
+      "peak_time_s": 2.0913426999999998,
+      "cutoff_time_s": 2.1913427,
+      "original_duration_s": 3.662804999999935,
+      "retained_samples": {
+        "g1": 1086,
+        "g2": 1086,
+        "g3": 1084,
+        "imu": 220
+      }
+    },
+    {
+      "trial_id": "T0010",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0010_a1",
+      "peak_time_s": 1.7709449000000002,
+      "cutoff_time_s": 1.8709449000000002,
+      "original_duration_s": 4.027679999999918,
+      "retained_samples": {
+        "g1": 926,
+        "g2": 926,
+        "g3": 925,
+        "imu": 188
+      }
+    },
+    {
+      "trial_id": "T0011",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "middle_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0011_a1",
+      "peak_time_s": 2.3417065,
+      "cutoff_time_s": 2.4417065,
+      "original_duration_s": 3.650194000000056,
+      "retained_samples": {
+        "g1": 1204,
+        "g2": 1205,
+        "g3": 1206,
+        "imu": 245
+      }
+    },
+    {
+      "trial_id": "T0012",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "middle_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0012_a1",
+      "peak_time_s": 2.7517172,
+      "cutoff_time_s": 2.8517172,
+      "original_duration_s": 4.322967999999946,
+      "retained_samples": {
+        "g1": 1408,
+        "g2": 1410,
+        "g3": 1411,
+        "imu": 286
+      }
+    },
+    {
+      "trial_id": "T0013",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0013_a1",
+      "peak_time_s": 3.1717202,
+      "cutoff_time_s": 3.2717202000000003,
+      "original_duration_s": 4.565576999999848,
+      "retained_samples": {
+        "g1": 1621,
+        "g2": 1621,
+        "g3": 1620,
+        "imu": 328
+      }
+    },
+    {
+      "trial_id": "T0014",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "left_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0014_a1",
+      "peak_time_s": 2.7764056,
+      "cutoff_time_s": 2.8764056,
+      "original_duration_s": 3.906934999999976,
+      "retained_samples": {
+        "g1": 1428,
+        "g2": 1423,
+        "g3": 1424,
+        "imu": 288
+      }
+    },
+    {
+      "trial_id": "T0015",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0015_a1",
+      "peak_time_s": 2.4267480000000003,
+      "cutoff_time_s": 2.5267480000000004,
+      "original_duration_s": 3.9107380000000376,
+      "retained_samples": {
+        "g1": 1248,
+        "g2": 1254,
+        "g3": 1248,
+        "imu": 253
+      }
+    },
+    {
+      "trial_id": "T0016",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0016_a1",
+      "peak_time_s": 1.8616852,
+      "cutoff_time_s": 1.9616852,
+      "original_duration_s": 3.559637000000066,
+      "retained_samples": {
+        "g1": 970,
+        "g2": 971,
+        "g3": 971,
+        "imu": 197
+      }
+    },
+    {
+      "trial_id": "T0017",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0017_a1",
+      "peak_time_s": 2.5991316,
+      "cutoff_time_s": 2.6991316000000003,
+      "original_duration_s": 4.026646000000028,
+      "retained_samples": {
+        "g1": 1340,
+        "g2": 1339,
+        "g3": 1339,
+        "imu": 270
+      }
+    },
+    {
+      "trial_id": "T0018",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "left_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0018_a1",
+      "peak_time_s": 2.7420779,
+      "cutoff_time_s": 2.8420779,
+      "original_duration_s": 4.230070999999953,
+      "retained_samples": {
+        "g1": 1411,
+        "g2": 1405,
+        "g3": 1405,
+        "imu": 284
+      }
+    },
+    {
+      "trial_id": "T0019",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "left_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0019_a1",
+      "peak_time_s": 2.6570238,
+      "cutoff_time_s": 2.7570238000000002,
+      "original_duration_s": 4.078952000000072,
+      "retained_samples": {
+        "g1": 1367,
+        "g2": 1363,
+        "g3": 1369,
+        "imu": 275
+      }
+    },
+    {
+      "trial_id": "T0020",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0020_a1",
+      "peak_time_s": 2.7959492999999997,
+      "cutoff_time_s": 2.8959493,
+      "original_duration_s": 4.309655000000021,
+      "retained_samples": {
+        "g1": 1437,
+        "g2": 1432,
+        "g3": 1438,
+        "imu": 289
+      }
+    },
+    {
+      "trial_id": "T0021",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0021_a1",
+      "peak_time_s": 3.0174147000000002,
+      "cutoff_time_s": 3.1174147000000003,
+      "original_duration_s": 4.592646999999943,
+      "retained_samples": {
+        "g1": 1544,
+        "g2": 1543,
+        "g3": 1542,
+        "imu": 312
+      }
+    },
+    {
+      "trial_id": "T0022",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0022_a1",
+      "peak_time_s": 2.9458450000000003,
+      "cutoff_time_s": 3.0458450000000004,
+      "original_duration_s": 5.035818000000063,
+      "retained_samples": {
+        "g1": 1508,
+        "g2": 1508,
+        "g3": 1507,
+        "imu": 305
+      }
+    },
+    {
+      "trial_id": "T0023",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "left_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0023_a1",
+      "peak_time_s": 2.2865026000000004,
+      "cutoff_time_s": 2.3865026000000005,
+      "original_duration_s": 4.302593999999999,
+      "retained_samples": {
+        "g1": 1176,
+        "g2": 1177,
+        "g3": 1178,
+        "imu": 239
+      }
+    },
+    {
+      "trial_id": "T0024",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "left_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0024_a1",
+      "peak_time_s": 2.6718284000000003,
+      "cutoff_time_s": 2.7718284000000004,
+      "original_duration_s": 4.220358999999917,
+      "retained_samples": {
+        "g1": 1371,
+        "g2": 1376,
+        "g3": 1371,
+        "imu": 278
+      }
+    },
+    {
+      "trial_id": "T0025",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "right_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0025_a1",
+      "peak_time_s": 2.5384691000000004,
+      "cutoff_time_s": 2.6384691000000005,
+      "original_duration_s": 3.8088239999999587,
+      "retained_samples": {
+        "g1": 1308,
+        "g2": 1309,
+        "g3": 1303,
+        "imu": 264
+      }
+    },
+    {
+      "trial_id": "T0026",
+      "attempt": 3,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0026_a3",
+      "peak_time_s": 2.9270572,
+      "cutoff_time_s": 3.0270572000000002,
+      "original_duration_s": 4.726996999999983,
+      "retained_samples": {
+        "g1": 1498,
+        "g2": 1499,
+        "g3": 1497,
+        "imu": 303
+      }
+    },
+    {
+      "trial_id": "T0027",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_top",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0027_a1",
+      "peak_time_s": 2.6092526,
+      "cutoff_time_s": 2.7092526,
+      "original_duration_s": 4.487170999999989,
+      "retained_samples": {
+        "g1": 1338,
+        "g2": 1345,
+        "g3": 1339,
+        "imu": 270
+      }
+    },
+    {
+      "trial_id": "T0028",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0028_a1",
+      "peak_time_s": 2.6754052,
+      "cutoff_time_s": 2.7754052000000002,
+      "original_duration_s": 4.04965900000002,
+      "retained_samples": {
+        "g1": 1372,
+        "g2": 1372,
+        "g3": 1372,
+        "imu": 278
+      }
+    },
+    {
+      "trial_id": "T0029",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0029_a1",
+      "peak_time_s": 2.8168199,
+      "cutoff_time_s": 2.9168199,
+      "original_duration_s": 4.2098289999999,
+      "retained_samples": {
+        "g1": 1444,
+        "g2": 1443,
+        "g3": 1443,
+        "imu": 291
+      }
+    },
+    {
+      "trial_id": "T0030",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "right_top",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0030_a1",
+      "peak_time_s": 2.511483,
+      "cutoff_time_s": 2.611483,
+      "original_duration_s": 3.9571789999999964,
+      "retained_samples": {
+        "g1": 1296,
+        "g2": 1290,
+        "g3": 1296,
+        "imu": 262
+      }
+    },
+    {
+      "trial_id": "T0031",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "right_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0031_a1",
+      "peak_time_s": 2.58361,
+      "cutoff_time_s": 2.6836100000000003,
+      "original_duration_s": 4.059799000000112,
+      "retained_samples": {
+        "g1": 1331,
+        "g2": 1325,
+        "g3": 1332,
+        "imu": 268
+      }
+    },
+    {
+      "trial_id": "T0032",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0032_a1",
+      "peak_time_s": 3.7053399000000002,
+      "cutoff_time_s": 3.8053399000000003,
+      "original_duration_s": 4.987233999999944,
+      "retained_samples": {
+        "g1": 1886,
+        "g2": 1882,
+        "g3": 1888,
+        "imu": 381
+      }
+    },
+    {
+      "trial_id": "T0033",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_bottom",
+      "intensity": "soft",
+      "data_dir": "trial_data/T0033_a1",
+      "peak_time_s": 2.6674778,
+      "cutoff_time_s": 2.7674778,
+      "original_duration_s": 4.135963999999831,
+      "retained_samples": {
+        "g1": 1374,
+        "g2": 1368,
+        "g3": 1373,
+        "imu": 276
+      }
+    },
+    {
+      "trial_id": "T0034",
+      "attempt": 1,
+      "split": "test",
+      "condition": "held-steady-clean",
+      "zone": "right_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0034_a1",
+      "peak_time_s": 2.6529327,
+      "cutoff_time_s": 2.7529327,
+      "original_duration_s": 4.594583000000057,
+      "retained_samples": {
+        "g1": 1366,
+        "g2": 1360,
+        "g3": 1367,
+        "imu": 276
+      }
+    },
+    {
+      "trial_id": "T0035",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0035_a1",
+      "peak_time_s": 3.1595879,
+      "cutoff_time_s": 3.2595879,
+      "original_duration_s": 4.521435999999994,
+      "retained_samples": {
+        "g1": 1614,
+        "g2": 1609,
+        "g3": 1612,
+        "imu": 325
+      }
+    },
+    {
+      "trial_id": "T0036",
+      "attempt": 1,
+      "split": "train",
+      "condition": "held-steady-clean",
+      "zone": "right_bottom",
+      "intensity": "hard",
+      "data_dir": "trial_data/T0036_a1",
+      "peak_time_s": 2.8580752,
+      "cutoff_time_s": 2.9580752,
+      "original_duration_s": 4.707209000000148,
+      "retained_samples": {
+        "g1": 1464,
+        "g2": 1464,
+        "g3": 1462,
+        "imu": 295
+      }
+    }
+  ]
+}

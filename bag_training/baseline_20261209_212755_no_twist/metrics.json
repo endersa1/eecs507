@@ -1,0 +1,737 @@
+{
+  "dataset": "dataset_20261209_212755",
+  "accepted_split": {
+    "test": 84,
+    "train": 212
+  },
+  "matched_split": {
+    "train": 204,
+    "test": 81
+  },
+  "excluded_accepted_trials": [
+    {
+      "trial_id": "T0190",
+      "attempt": 1,
+      "split": "train",
+      "reason": "SYNC fraction below 1.0",
+      "sensors": [
+        "imu"
+      ]
+    },
+    {
+      "trial_id": "T0277",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0278",
+      "attempt": 1,
+      "split": "test",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0279",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0280",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0281",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0282",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0283",
+      "attempt": 1,
+      "split": "test",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0284",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0285",
+      "attempt": 1,
+      "split": "train",
+      "reason": "Twist trials excluded for this run"
+    },
+    {
+      "trial_id": "T0286",
+      "attempt": 1,
+      "split": "test",
+      "reason": "Twist trials excluded for this run"
+    }
+  ],
+  "train_detection_windows": {
+    "punch": 262,
+    "no_punch": 366
+  },
+  "impact_time_reference": {
+    "method": "Highest 40 ms combined geophone first-difference RMS peak for singles; top two for doubles, ordered by time.",
+    "minimum_peak_separation_seconds": 0.6
+  },
+  "detection_evaluation": "Clip-level presence and candidate alarm rates in no-punch clips.",
+  "localization_evaluation": "Zone scoring at ranked reference peaks using the recorded punch count.",
+  "limitations": "Same-session evaluation. Reference peaks use the same geophone signals as the models and provide no independent timing validation.",
+  "variants": {
+    "geophones": {
+      "detection": {
+        "true_positive": 60,
+        "false_positive": 1,
+        "true_negative": 20,
+        "false_negative": 0,
+        "precision": 0.9836065573770492,
+        "recall": 1.0,
+        "f1": 0.9917355371900827
+      },
+      "negative_alarms": {
+        "clips": 21,
+        "clips_with_alarm": 1,
+        "alarms": 1,
+        "scan_seconds": 113.6969227,
+        "alarms_per_minute": 0.5277187682406816
+      },
+      "moving_negative_alarms": {
+        "clips": 18,
+        "clips_with_alarm": 0,
+        "alarms": 0,
+        "scan_seconds": 102.7281945,
+        "alarms_per_minute": 0.0
+      },
+      "localization": {
+        "punches": 96,
+        "correct_punches": 80,
+        "accuracy": 0.8333333333333334,
+        "trials": 60,
+        "all_zones_correct_trials": 45,
+        "confusion_matrix": {
+          "middle_top": {
+            "middle_top": 12,
+            "middle_bottom": 2,
+            "left_top": 2,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "middle_bottom": {
+            "middle_top": 3,
+            "middle_bottom": 9,
+            "left_top": 0,
+            "left_bottom": 1,
+            "right_top": 1,
+            "right_bottom": 2
+          },
+          "left_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 16,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "left_bottom": {
+            "middle_top": 1,
+            "middle_bottom": 1,
+            "left_top": 2,
+            "left_bottom": 12,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "right_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 16,
+            "right_bottom": 0
+          },
+          "right_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 1,
+            "right_bottom": 15
+          }
+        }
+      },
+      "reference_peak_detection": {
+        "peaks": 96,
+        "alarms_at_reference_peaks": 96,
+        "reference_peak_recall": 1.0
+      },
+      "excess_alarms_on_punch_clips": {
+        "clips": 60,
+        "clips_with_excess": 18,
+        "minimum_false_alarms": 21
+      },
+      "recall_by_punch_phase": {
+        "single_steady": 1.0,
+        "single_release": 1.0,
+        "double": 1.0
+      },
+      "negative_alarms_by_kind": {
+        "stationary": {
+          "clips": 3,
+          "clips_with_alarm": 1,
+          "alarms": 1,
+          "scan_seconds": 10.968728200000001,
+          "alarms_per_minute": 5.470096341707145
+        },
+        "swing_decelerating_or_reversing": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 22.479978,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_gentle": {
+          "clips": 5,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 24.0490858,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_strong": {
+          "clips": 4,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 21.7898157,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_gentle": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.1594335,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_strong": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.2498815,
+          "alarms_per_minute": 0.0
+        }
+      },
+      "localization_by_phase": {
+        "single_steady": {
+          "punches": 12,
+          "correct_punches": 9,
+          "accuracy": 0.75,
+          "trials": 12,
+          "all_zones_correct_trials": 9,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 2,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 1,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 1,
+              "right_bottom": 0
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 1,
+              "middle_bottom": 1,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "single_release": {
+          "punches": 12,
+          "correct_punches": 12,
+          "accuracy": 1.0,
+          "trials": 12,
+          "all_zones_correct_trials": 12,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 2,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 2,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 2,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "double": {
+          "punches": 72,
+          "correct_punches": 59,
+          "accuracy": 0.8194444444444444,
+          "trials": 36,
+          "all_zones_correct_trials": 24,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 8,
+              "middle_bottom": 2,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 3,
+              "middle_bottom": 6,
+              "left_top": 0,
+              "left_bottom": 1,
+              "right_top": 0,
+              "right_bottom": 2
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 12,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 10,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 12,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 1,
+              "right_bottom": 11
+            }
+          }
+        }
+      }
+    },
+    "geophones_and_imu": {
+      "detection": {
+        "true_positive": 60,
+        "false_positive": 0,
+        "true_negative": 21,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "negative_alarms": {
+        "clips": 21,
+        "clips_with_alarm": 0,
+        "alarms": 0,
+        "scan_seconds": 113.6969227,
+        "alarms_per_minute": 0.0
+      },
+      "moving_negative_alarms": {
+        "clips": 18,
+        "clips_with_alarm": 0,
+        "alarms": 0,
+        "scan_seconds": 102.7281945,
+        "alarms_per_minute": 0.0
+      },
+      "localization": {
+        "punches": 96,
+        "correct_punches": 91,
+        "accuracy": 0.9479166666666666,
+        "trials": 60,
+        "all_zones_correct_trials": 55,
+        "confusion_matrix": {
+          "middle_top": {
+            "middle_top": 15,
+            "middle_bottom": 0,
+            "left_top": 1,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "middle_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 14,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 2
+          },
+          "left_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 16,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "left_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 1,
+            "left_top": 1,
+            "left_bottom": 14,
+            "right_top": 0,
+            "right_bottom": 0
+          },
+          "right_top": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 16,
+            "right_bottom": 0
+          },
+          "right_bottom": {
+            "middle_top": 0,
+            "middle_bottom": 0,
+            "left_top": 0,
+            "left_bottom": 0,
+            "right_top": 0,
+            "right_bottom": 16
+          }
+        }
+      },
+      "reference_peak_detection": {
+        "peaks": 96,
+        "alarms_at_reference_peaks": 96,
+        "reference_peak_recall": 1.0
+      },
+      "excess_alarms_on_punch_clips": {
+        "clips": 60,
+        "clips_with_excess": 21,
+        "minimum_false_alarms": 24
+      },
+      "recall_by_punch_phase": {
+        "single_steady": 1.0,
+        "single_release": 1.0,
+        "double": 1.0
+      },
+      "negative_alarms_by_kind": {
+        "stationary": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 10.968728200000001,
+          "alarms_per_minute": 0.0
+        },
+        "swing_decelerating_or_reversing": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 22.479978,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_gentle": {
+          "clips": 5,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 24.0490858,
+          "alarms_per_minute": 0.0
+        },
+        "swing_forward_back_strong": {
+          "clips": 4,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 21.7898157,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_gentle": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.1594335,
+          "alarms_per_minute": 0.0
+        },
+        "swing_side_to_side_strong": {
+          "clips": 3,
+          "clips_with_alarm": 0,
+          "alarms": 0,
+          "scan_seconds": 17.2498815,
+          "alarms_per_minute": 0.0
+        }
+      },
+      "localization_by_phase": {
+        "single_steady": {
+          "punches": 12,
+          "correct_punches": 8,
+          "accuracy": 0.6666666666666666,
+          "trials": 12,
+          "all_zones_correct_trials": 8,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 1,
+              "middle_bottom": 0,
+              "left_top": 1,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 1,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 1
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 1,
+              "left_top": 1,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "single_release": {
+          "punches": 12,
+          "correct_punches": 12,
+          "accuracy": 1.0,
+          "trials": 12,
+          "all_zones_correct_trials": 12,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 2,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 2,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 2,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 2,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 2,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 2
+            }
+          }
+        },
+        "double": {
+          "punches": 72,
+          "correct_punches": 71,
+          "accuracy": 0.9861111111111112,
+          "trials": 36,
+          "all_zones_correct_trials": 35,
+          "confusion_matrix": {
+            "middle_top": {
+              "middle_top": 12,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "middle_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 11,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 1
+            },
+            "left_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 12,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "left_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 12,
+              "right_top": 0,
+              "right_bottom": 0
+            },
+            "right_top": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 12,
+              "right_bottom": 0
+            },
+            "right_bottom": {
+              "middle_top": 0,
+              "middle_bottom": 0,
+              "left_top": 0,
+              "left_bottom": 0,
+              "right_top": 0,
+              "right_bottom": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_held_out_trials": {
+    "detection": {
+      "both_correct": 80,
+      "geophones_only_correct": 0,
+      "geophones_and_imu_only_correct": 1,
+      "both_wrong": 0
+    },
+    "all_zones_correct": {
+      "both_correct": 44,
+      "geophones_only_correct": 1,
+      "geophones_and_imu_only_correct": 11,
+      "both_wrong": 4
+    }
+  }
+}

@@ -1,0 +1,25 @@
+SMART PUNCHING BAG — HANDOFF TO CODEX ON ANOTHER DEVICE
+
+1. Download Smart_Punching_Bag_Codex_Handoff.zip, extract it on the machine
+   running Codex (preferably inside your working project folder).
+2. Put AGENTS.md and PROJECT_HANDOFF_FOR_CODEX.md at the root of that project.
+3. ALSO COPY YOUR CURRENT LIVE PI CODE AND DATA. This archive contains ChatGPT
+   snapshots, not automatically your newest ~/geoscope-gateway edits or
+   ~/bag_training captured datasets. Diff before replacing any live file.
+4. Start Codex with that project folder as its working directory.
+5. Say:
+   "Read AGENTS.md and PROJECT_HANDOFF_FOR_CODEX.md, then inspect the current
+   bag_dataset_gui.py and README. Continue from the existing implementation,
+   do not rewrite the experiment protocol, and audit synchronized timing,
+   Space-stop capture, one-second stillness gating, and train/test labels."
+
+SAME OPENAI ACCOUNT:
+- You can access this ChatGPT conversation on the other device in ChatGPT.
+- Codex chat sessions do not automatically receive this ChatGPT thread.
+- For a VERBATIM transcript of all the messages, use ChatGPT Settings > Data
+  Controls > Export data, then inspect your export for the relevant thread.
+  The archive here is a detailed technical handoff plus source snapshots, not
+  a literal copy of every message or hidden context.
+
+Security: review any raw logs for private network details before posting
+these files in a PUBLIC repository.

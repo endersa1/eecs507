@@ -265,8 +265,8 @@ T0168,1,1,train,double,left_bottom,hard,unknown,still,4859.678463,0.812426,,,cue
 T0168,1,2,train,double,right_bottom,hard,unknown,swinging_expected,4860.789210,1.923173,,,cue_only_not_verified
 T0169,1,1,train,double,right_top,soft,unknown,still,4874.266053,0.807578,,,cue_only_not_verified
 T0169,1,2,train,double,middle_top,soft,unknown,swinging_expected,4875.372729,1.914254,,,cue_only_not_verified
-T0170,1,1,test,double,right_top,soft,unknown,still,4888.256884,0.808763,,,cue_only_not_verified
-T0170,1,2,test,double,middle_top,soft,unknown,swinging_expected,4889.363323,1.915201,,,cue_only_not_verified
+T0170,1,1,test,double,middle_top,soft,unknown,still,4888.256884,0.808763,,,operator_confirmed_zone_order_cue_time_unverified
+T0170,1,2,test,double,right_top,soft,unknown,swinging_expected,4889.363323,1.915201,,,operator_confirmed_zone_order_cue_time_unverified
 T0171,1,1,train,double,right_top,hard,unknown,still,4912.026125,0.807878,,,cue_only_not_verified
 T0171,1,2,train,double,middle_top,hard,unknown,swinging_expected,4913.132438,1.914191,,,cue_only_not_verified
 T0172,1,1,train,double,right_top,hard,unknown,still,4930.824063,0.807575,,,cue_only_not_verified
