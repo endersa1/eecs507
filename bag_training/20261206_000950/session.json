@@ -1,0 +1,51 @@
+{
+  "geometry_cm": {
+    "g1": [
+      22.86,
+      0.0
+    ],
+    "g2": [
+      0.0,
+      0.0
+    ],
+    "g3": [
+      11.43,
+      68.58
+    ],
+    "imu": [
+      11.43,
+      78.74
+    ]
+  },
+  "calibration_xy_cm": {
+    "g1": [
+      22.2885,
+      1.143
+    ],
+    "g2": [
+      0.5715,
+      1.143
+    ],
+    "g3": [
+      11.43,
+      66.294
+    ],
+    "center": [
+      11.43,
+      22.86
+    ]
+  },
+  "N_SETS": 2,
+  "strengths": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "ordered_targets": [
+    "g1",
+    "g2",
+    "g3",
+    "center"
+  ],
+  "notes": "Strengths are instructed labels, not force in Newtons. Start each tap from a stopped bag. Swing is measured after impact."
+}

@@ -1,0 +1,1 @@
+trial_time_s,pi_monotonic_s,mcu_timestamp_us,ax_m_s2,ay_m_s2,az_m_s2,gx_rad_s,gy_rad_s,gz_rad_s,mx_uT,my_uT,mz_uT,sync_mode

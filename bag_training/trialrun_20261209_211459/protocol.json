@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-12-10T02:14:59+00:00",
+  "plan_seed": 473507,
+  "trial_run": true,
+  "trial_run_note": "middle_right is a trial-run-only location; not one of the six training zones",
+  "zones": [
+    "middle_top",
+    "middle_bottom",
+    "left_top",
+    "left_bottom",
+    "right_top",
+    "right_bottom"
+  ],
+  "zone_note": "middle=front center, left/right=two side regions",
+  "intensities": [
+    "soft",
+    "hard"
+  ],
+  "geometry_cm": {
+    "g1": [
+      22.86,
+      0
+    ],
+    "g2": [
+      0,
+      0
+    ],
+    "g3": [
+      11.43,
+      68.58
+    ],
+    "imu": [
+      11.43,
+      78.74
+    ]
+  },
+  "trial_duration": "manual_space_stop",
+  "gui_first_cue_seconds": 0.8,
+  "gui_second_cue_seconds": 1.9,
+  "gui_min_post_last_cue_seconds": 2.0,
+  "stillness": {
+    "duration_s": 1.0,
+    "gyro_rms_max_rad_s": 0.11,
+    "accel_std_max_m_s2": 0.45
+  },
+  "counts": {
+    "trials": 3,
+    "single": 2,
+    "double": 1,
+    "negative": 0,
+    "punches": 4,
+    "splits": {
+      "trial_run": 3
+    }
+  },
+  "ground_truth_warning": "Cue timestamps are not impact timestamps; annotate from video/independent sensor later.",
+  "split_warning": "Trial-level same-session split estimates same-session performance only.",
+  "sampling_hz": {
+    "geophones": 500.0,
+    "imu": 100.0
+  }
+}

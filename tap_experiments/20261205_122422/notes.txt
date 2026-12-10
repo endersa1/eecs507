@@ -1,0 +1,8 @@
+Surface/bag: 
+G1 position and orientation: 
+G2 position and orientation: 
+Distance between sensors: 
+Amplifier gains: 
+Tap method: 
+Power supply: 
+Other observations: 

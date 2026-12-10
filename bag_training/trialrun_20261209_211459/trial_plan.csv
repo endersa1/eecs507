@@ -1,0 +1,4 @@
+trial_id,phase,condition,zone_1,zone_2,intensity,negative_kind,repetition,planned_punches,split
+T0001,single_steady,single_steady,middle_top,,soft,,1,1,trial_run
+T0002,single_release,single_release,middle_top,,soft,,1,1,trial_run
+T0003,double,still_then_swinging,middle_top,middle_right,soft,,1,2,trial_run

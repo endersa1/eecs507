@@ -1,0 +1,3 @@
+T0001: 2406/2406/2406 geophone samples, 486 IMU samples
+T0002: 2606/2605/2606 geophone samples, 527 IMU samples
+T0003: 2291/2292/2291 geophone samples, 464 IMU samples

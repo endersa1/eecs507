@@ -1,0 +1,64 @@
+{
+  "completed": false,
+  "geometry_cm": {
+    "g1": [
+      22.86,
+      0.0
+    ],
+    "g2": [
+      0.0,
+      0.0
+    ],
+    "g3": [
+      11.43,
+      68.58
+    ]
+  },
+  "samples": [
+    {
+      "tap_pi_s": 42933.147904,
+      "g1_peak": 15.0,
+      "g1_rms100": 9.50473566176356,
+      "g1_samples": 310,
+      "g1_clipped": 0,
+      "g1_sync_mode": "SYNC",
+      "g2_peak": 17.0,
+      "g2_rms100": 10.796295661012625,
+      "g2_samples": 303,
+      "g2_clipped": 0,
+      "g2_sync_mode": "SYNC",
+      "g3_peak": 18.0,
+      "g3_rms100": 10.942577392917995,
+      "g3_samples": 305,
+      "g3_clipped": 0,
+      "g3_sync_mode": "SYNC",
+      "imu_pre_gyro_rms": 0.05457948332478057,
+      "imu_post_gyro_rms": 0.055139142176860174,
+      "imu_post_gyro_peak": 0.05822370651203855,
+      "imu_impact_accel_peak": 0.05445181356024758,
+      "imu_post_accel_mag_peak": 9.88897300026651,
+      "imu_impact_dx": -0.0389999999999997,
+      "imu_impact_dy": 0.0,
+      "imu_impact_dz": 0.03799999999999981,
+      "imu_post_gx_mean": 0.023183333333333334,
+      "imu_post_gy_mean": -0.04962500000000001,
+      "imu_post_gz_mean": -0.0060500000000000016,
+      "imu_mag_valid": 1,
+      "imu_mx_mean": 0.0,
+      "imu_my_mean": 0.11602500000000002,
+      "imu_mz_mean": -13.296500000000002,
+      "imu_sync_mode": "SYNC",
+      "g1_g2": 0.8803700787934956,
+      "g1_g3": 0.8686011823791164,
+      "g2_g3": 0.9866318759600418,
+      "event_id": 1,
+      "phase": "calibration",
+      "strength": "low",
+      "strength_round": 1,
+      "set_number": 1,
+      "location_label": "g1",
+      "true_x_cm": 22.2885,
+      "true_y_cm": 1.143
+    }
+  ]
+}

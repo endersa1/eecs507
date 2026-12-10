@@ -1,0 +1,21 @@
+host name: host
+host password: 507-host
+
+network name: GeoMCU-Net
+network password: 507pass5O7!
+rpi ipv4: 192.168.50.1/24
+port: 1883
+UUID: 531101c0-9d45-47b7-b2ce-e7b3426ad01d
+client ids: geophone-1 & geophone-2
+
+enable MQTT broker:
+sudo systemctl enable mosquitto
+sudo systemctl restart mosquitto
+sudo systemctl status mosquitto
+
+start Hotspot:
+sudo nmcli connection down Hotspot
+sudo nmcli connection up Hotspot
+
+test connection:
+mosquitto_sub -h 127.0.0.1 -t '#' -v

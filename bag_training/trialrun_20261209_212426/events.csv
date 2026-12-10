@@ -1,0 +1,5 @@
+trial_id,attempt,event_index,split,phase,zone,intensity,punch_type,bag_state_at_cue,cue_pi_s,cue_rel_s,verified_impact_pi_s,verified_impact_relative_s,annotation_source
+T0001,2,1,trial_run,single_steady,middle_top,soft,unknown,still,909.175950,0.805346,,,cue_only_not_verified
+T0002,1,1,trial_run,single_release,middle_top,soft,unknown,still,961.700708,0.805487,,,cue_only_not_verified
+T0003,1,1,trial_run,double,middle_top,soft,unknown,still,978.542694,0.805421,,,cue_only_not_verified
+T0003,1,2,trial_run,double,middle_right,soft,unknown,swinging_expected,979.648992,1.911719,,,cue_only_not_verified

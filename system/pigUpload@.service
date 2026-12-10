@@ -1,0 +1,20 @@
+[Unit]
+Description=Upload Geophone Data with Rclone
+Documentation=https://rclone.org/commands/rclone_serve_webdav/
+After=local-fs.target network-online.target
+
+[Service]
+Type=oneshot
+Environment=PIGNET_DIR="/media/hdd/"
+Environment=REMOTE_PATH="PigNet/"
+
+Nice=19
+CPUSchedulingPolicy=idle
+IOSchedulingClass=idle
+CPUQuota=50%
+
+ExecStartPre=%h/bin/pigArchive.sh
+ExecStart=/usr/bin/rclone copy "${PIGNET_DIR}" %i":${REMOTE_PATH}" -v --local-no-check-updated --exclude 'data/*/'
+
+[Install]
+WantedBy=default.target

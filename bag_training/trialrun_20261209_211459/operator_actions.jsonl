@@ -1,0 +1,5 @@
+{"event": "operator_begin", "utc": "2026-12-10T02:15:05+00:00", "pi_monotonic_s": 319.437628753, "trial_id": "T0001"}
+{"event": "recording_start", "utc": "2026-12-10T02:15:08+00:00", "pi_monotonic_s": 322.516716455, "trial_id": "T0001", "attempt": 1, "start_pi_s": 322.509812399}
+{"event": "punch_cue", "utc": "2026-12-10T02:15:08+00:00", "pi_monotonic_s": 323.323501325, "trial_id": "T0001", "event_index": 1, "cue_pi_s": 323.323180806, "zone": "middle_top"}
+{"event": "space_stop", "utc": "2026-12-10T02:15:12+00:00", "pi_monotonic_s": 327.069061545, "trial_id": "T0001", "attempt": 1, "stop_pi_s": 327.068985971, "start_pi_s": 322.509812399, "cue_times": [323.323180806]}
+{"event": "gui_exit", "utc": "2026-12-10T02:24:21+00:00", "pi_monotonic_s": 876.038746347, "completed": 0, "total": 3}

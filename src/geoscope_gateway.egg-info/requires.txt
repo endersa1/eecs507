@@ -1,0 +1,7 @@
+aiofile>=3.7
+aiopath
+aiomqtt>=2.0
+orjson>=3.0
+sliplib>=0.6
+python-periphery>=2.0
+dvg-ringbuffer>=1.0

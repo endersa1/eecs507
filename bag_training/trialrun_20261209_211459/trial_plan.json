@@ -1,0 +1,38 @@
+[
+  {
+    "phase": "single_steady",
+    "condition": "single_steady",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "trial_run",
+    "trial_id": "T0001"
+  },
+  {
+    "phase": "single_release",
+    "condition": "single_release",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "trial_run",
+    "trial_id": "T0002"
+  },
+  {
+    "phase": "double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "middle_right",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "trial_run",
+    "trial_id": "T0003"
+  }
+]
