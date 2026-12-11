@@ -1,0 +1,9 @@
+trial_id,attempt,event_index,split,phase,zone,intensity,punch_type,bag_state_at_cue,cue_pi_s,cue_rel_s,verified_impact_pi_s,verified_impact_relative_s,annotation_source
+T0001,1,1,final_test,single_swinging,middle_top,soft,unknown,swinging_expected,7148.729791,1.650546,,,cue_only_not_verified
+T0002,1,1,final_test,single_swinging,middle_top,hard,unknown,swinging_expected,7169.312961,1.662767,,,cue_only_not_verified
+T0003,1,1,final_test,single_swinging,middle_bottom,soft,unknown,swinging_expected,7189.909397,1.616414,,,cue_only_not_verified
+T0004,1,1,final_test,single_swinging,middle_bottom,hard,unknown,swinging_expected,7208.950182,1.663063,,,cue_only_not_verified
+T0005,1,1,final_test,single_swinging,left_top,soft,unknown,swinging_expected,7263.273631,1.642176,,,cue_only_not_verified
+T0006,1,1,final_test,single_swinging,left_top,hard,unknown,swinging_expected,7285.826067,1.671849,,,cue_only_not_verified
+T0007,1,1,final_test,single_swinging,left_bottom,soft,unknown,swinging_expected,7302.304201,1.690974,,,cue_only_not_verified
+T0008,1,1,final_test,single_swinging,left_bottom,hard,unknown,swinging_expected,7326.943340,1.606796,,,cue_only_not_verified

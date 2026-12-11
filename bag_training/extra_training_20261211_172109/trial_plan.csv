@@ -1,0 +1,157 @@
+trial_id,phase,condition,zone_1,zone_2,zone_3,zone_4,intensity,strike_intensities,strike_zones,cue_offsets_s,timing_pattern,negative_kind,repetition,planned_punches,split
+T0001,single_steady,steady_redo,middle_top,,,,soft,,,,,,1,1,train
+T0002,single_steady,steady_redo,middle_top,,,,soft,,,,,,2,1,train
+T0003,single_steady,steady_redo,middle_top,,,,soft,,,,,,3,1,train
+T0004,single_steady,steady_redo,middle_top,,,,hard,,,,,,1,1,train
+T0005,single_steady,steady_redo,middle_top,,,,hard,,,,,,2,1,train
+T0006,single_steady,steady_redo,middle_top,,,,hard,,,,,,3,1,train
+T0007,single_steady,steady_redo,middle_bottom,,,,soft,,,,,,1,1,train
+T0008,single_steady,steady_redo,middle_bottom,,,,soft,,,,,,2,1,train
+T0009,single_steady,steady_redo,middle_bottom,,,,soft,,,,,,3,1,train
+T0010,single_steady,steady_redo,middle_bottom,,,,hard,,,,,,1,1,train
+T0011,single_steady,steady_redo,middle_bottom,,,,hard,,,,,,2,1,train
+T0012,single_steady,steady_redo,middle_bottom,,,,hard,,,,,,3,1,train
+T0013,single_steady,steady_redo,left_top,,,,soft,,,,,,1,1,train
+T0014,single_steady,steady_redo,left_top,,,,soft,,,,,,2,1,train
+T0015,single_steady,steady_redo,left_top,,,,soft,,,,,,3,1,train
+T0016,single_steady,steady_redo,left_top,,,,hard,,,,,,1,1,train
+T0017,single_steady,steady_redo,left_top,,,,hard,,,,,,2,1,train
+T0018,single_steady,steady_redo,left_top,,,,hard,,,,,,3,1,train
+T0019,single_steady,steady_redo,left_bottom,,,,soft,,,,,,1,1,train
+T0020,single_steady,steady_redo,left_bottom,,,,soft,,,,,,2,1,train
+T0021,single_steady,steady_redo,left_bottom,,,,soft,,,,,,3,1,train
+T0022,single_steady,steady_redo,left_bottom,,,,hard,,,,,,1,1,train
+T0023,single_steady,steady_redo,left_bottom,,,,hard,,,,,,2,1,train
+T0024,single_steady,steady_redo,left_bottom,,,,hard,,,,,,3,1,train
+T0025,single_steady,steady_redo,right_top,,,,soft,,,,,,1,1,train
+T0026,single_steady,steady_redo,right_top,,,,soft,,,,,,2,1,train
+T0027,single_steady,steady_redo,right_top,,,,soft,,,,,,3,1,train
+T0028,single_steady,steady_redo,right_top,,,,hard,,,,,,1,1,train
+T0029,single_steady,steady_redo,right_top,,,,hard,,,,,,2,1,train
+T0030,single_steady,steady_redo,right_top,,,,hard,,,,,,3,1,train
+T0031,single_steady,steady_redo,right_bottom,,,,soft,,,,,,1,1,train
+T0032,single_steady,steady_redo,right_bottom,,,,soft,,,,,,2,1,train
+T0033,single_steady,steady_redo,right_bottom,,,,soft,,,,,,3,1,train
+T0034,single_steady,steady_redo,right_bottom,,,,hard,,,,,,1,1,train
+T0035,single_steady,steady_redo,right_bottom,,,,hard,,,,,,2,1,train
+T0036,single_steady,steady_redo,right_bottom,,,,hard,,,,,,3,1,train
+T0037,single_swinging,already_swinging_forward_back,middle_top,,,,soft,,,[1.6],,,1,1,train
+T0038,single_swinging,already_swinging_side_circular,middle_top,,,,soft,,,[1.6],,,1,1,train
+T0039,single_swinging,already_swinging_forward_back,middle_top,,,,hard,,,[1.6],,,1,1,train
+T0040,single_swinging,already_swinging_side_circular,middle_top,,,,hard,,,[1.6],,,1,1,train
+T0041,single_swinging,already_swinging_forward_back,middle_bottom,,,,soft,,,[1.6],,,1,1,train
+T0042,single_swinging,already_swinging_side_circular,middle_bottom,,,,soft,,,[1.6],,,1,1,train
+T0043,single_swinging,already_swinging_forward_back,middle_bottom,,,,hard,,,[1.6],,,1,1,train
+T0044,single_swinging,already_swinging_side_circular,middle_bottom,,,,hard,,,[1.6],,,1,1,train
+T0045,single_swinging,already_swinging_forward_back,left_top,,,,soft,,,[1.6],,,1,1,train
+T0046,single_swinging,already_swinging_side_circular,left_top,,,,soft,,,[1.6],,,1,1,train
+T0047,single_swinging,already_swinging_forward_back,left_top,,,,hard,,,[1.6],,,1,1,train
+T0048,single_swinging,already_swinging_side_circular,left_top,,,,hard,,,[1.6],,,1,1,train
+T0049,single_swinging,already_swinging_forward_back,left_bottom,,,,soft,,,[1.6],,,1,1,train
+T0050,single_swinging,already_swinging_side_circular,left_bottom,,,,soft,,,[1.6],,,1,1,train
+T0051,single_swinging,already_swinging_forward_back,left_bottom,,,,hard,,,[1.6],,,1,1,train
+T0052,single_swinging,already_swinging_side_circular,left_bottom,,,,hard,,,[1.6],,,1,1,train
+T0053,single_swinging,already_swinging_forward_back,right_top,,,,soft,,,[1.6],,,1,1,train
+T0054,single_swinging,already_swinging_side_circular,right_top,,,,soft,,,[1.6],,,1,1,train
+T0055,single_swinging,already_swinging_forward_back,right_top,,,,hard,,,[1.6],,,1,1,train
+T0056,single_swinging,already_swinging_side_circular,right_top,,,,hard,,,[1.6],,,1,1,train
+T0057,single_swinging,already_swinging_forward_back,right_bottom,,,,soft,,,[1.6],,,1,1,train
+T0058,single_swinging,already_swinging_side_circular,right_bottom,,,,soft,,,[1.6],,,1,1,train
+T0059,single_swinging,already_swinging_forward_back,right_bottom,,,,hard,,,[1.6],,,1,1,train
+T0060,single_swinging,already_swinging_side_circular,right_bottom,,,,hard,,,[1.6],,,1,1,train
+T0061,mixed_double,still_then_swinging,middle_top,middle_top,,,mixed,"['soft', 'hard']","['middle_top', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0062,mixed_double,still_then_swinging,middle_top,middle_top,,,mixed,"['soft', 'hard']","['middle_top', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0063,mixed_double,still_then_swinging,middle_top,middle_top,,,mixed,"['hard', 'soft']","['middle_top', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0064,mixed_double,still_then_swinging,middle_top,middle_top,,,mixed,"['hard', 'soft']","['middle_top', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0065,mixed_double,still_then_swinging,middle_top,right_top,,,mixed,"['soft', 'hard']","['middle_top', 'right_top']","[0.8, 1.35]",fast,,1,2,train
+T0066,mixed_double,still_then_swinging,middle_top,right_top,,,mixed,"['soft', 'hard']","['middle_top', 'right_top']","[0.8, 2.55]",delayed,,1,2,train
+T0067,mixed_double,still_then_swinging,middle_top,right_top,,,mixed,"['hard', 'soft']","['middle_top', 'right_top']","[0.8, 1.35]",fast,,1,2,train
+T0068,mixed_double,still_then_swinging,middle_top,right_top,,,mixed,"['hard', 'soft']","['middle_top', 'right_top']","[0.8, 2.55]",delayed,,1,2,train
+T0069,mixed_double,still_then_swinging,middle_top,left_top,,,mixed,"['soft', 'hard']","['middle_top', 'left_top']","[0.8, 1.35]",fast,,1,2,train
+T0070,mixed_double,still_then_swinging,middle_top,left_top,,,mixed,"['soft', 'hard']","['middle_top', 'left_top']","[0.8, 2.55]",delayed,,1,2,train
+T0071,mixed_double,still_then_swinging,middle_top,left_top,,,mixed,"['hard', 'soft']","['middle_top', 'left_top']","[0.8, 1.35]",fast,,1,2,train
+T0072,mixed_double,still_then_swinging,middle_top,left_top,,,mixed,"['hard', 'soft']","['middle_top', 'left_top']","[0.8, 2.55]",delayed,,1,2,train
+T0073,mixed_double,still_then_swinging,right_top,middle_top,,,mixed,"['soft', 'hard']","['right_top', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0074,mixed_double,still_then_swinging,right_top,middle_top,,,mixed,"['soft', 'hard']","['right_top', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0075,mixed_double,still_then_swinging,right_top,middle_top,,,mixed,"['hard', 'soft']","['right_top', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0076,mixed_double,still_then_swinging,right_top,middle_top,,,mixed,"['hard', 'soft']","['right_top', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0077,mixed_double,still_then_swinging,left_top,middle_top,,,mixed,"['soft', 'hard']","['left_top', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0078,mixed_double,still_then_swinging,left_top,middle_top,,,mixed,"['soft', 'hard']","['left_top', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0079,mixed_double,still_then_swinging,left_top,middle_top,,,mixed,"['hard', 'soft']","['left_top', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0080,mixed_double,still_then_swinging,left_top,middle_top,,,mixed,"['hard', 'soft']","['left_top', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0081,mixed_double,still_then_swinging,right_top,right_top,,,mixed,"['soft', 'hard']","['right_top', 'right_top']","[0.8, 1.35]",fast,,1,2,train
+T0082,mixed_double,still_then_swinging,right_top,right_top,,,mixed,"['soft', 'hard']","['right_top', 'right_top']","[0.8, 2.55]",delayed,,1,2,train
+T0083,mixed_double,still_then_swinging,right_top,right_top,,,mixed,"['hard', 'soft']","['right_top', 'right_top']","[0.8, 1.35]",fast,,1,2,train
+T0084,mixed_double,still_then_swinging,right_top,right_top,,,mixed,"['hard', 'soft']","['right_top', 'right_top']","[0.8, 2.55]",delayed,,1,2,train
+T0085,mixed_double,still_then_swinging,left_top,left_top,,,mixed,"['soft', 'hard']","['left_top', 'left_top']","[0.8, 1.35]",fast,,1,2,train
+T0086,mixed_double,still_then_swinging,left_top,left_top,,,mixed,"['soft', 'hard']","['left_top', 'left_top']","[0.8, 2.55]",delayed,,1,2,train
+T0087,mixed_double,still_then_swinging,left_top,left_top,,,mixed,"['hard', 'soft']","['left_top', 'left_top']","[0.8, 1.35]",fast,,1,2,train
+T0088,mixed_double,still_then_swinging,left_top,left_top,,,mixed,"['hard', 'soft']","['left_top', 'left_top']","[0.8, 2.55]",delayed,,1,2,train
+T0089,mixed_double,still_then_swinging,right_top,left_bottom,,,mixed,"['soft', 'hard']","['right_top', 'left_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0090,mixed_double,still_then_swinging,right_top,left_bottom,,,mixed,"['soft', 'hard']","['right_top', 'left_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0091,mixed_double,still_then_swinging,right_top,left_bottom,,,mixed,"['hard', 'soft']","['right_top', 'left_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0092,mixed_double,still_then_swinging,right_top,left_bottom,,,mixed,"['hard', 'soft']","['right_top', 'left_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0093,mixed_double,still_then_swinging,left_top,right_bottom,,,mixed,"['soft', 'hard']","['left_top', 'right_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0094,mixed_double,still_then_swinging,left_top,right_bottom,,,mixed,"['soft', 'hard']","['left_top', 'right_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0095,mixed_double,still_then_swinging,left_top,right_bottom,,,mixed,"['hard', 'soft']","['left_top', 'right_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0096,mixed_double,still_then_swinging,left_top,right_bottom,,,mixed,"['hard', 'soft']","['left_top', 'right_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0097,mixed_double,still_then_swinging,middle_bottom,middle_top,,,mixed,"['soft', 'hard']","['middle_bottom', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0098,mixed_double,still_then_swinging,middle_bottom,middle_top,,,mixed,"['soft', 'hard']","['middle_bottom', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0099,mixed_double,still_then_swinging,middle_bottom,middle_top,,,mixed,"['hard', 'soft']","['middle_bottom', 'middle_top']","[0.8, 1.35]",fast,,1,2,train
+T0100,mixed_double,still_then_swinging,middle_bottom,middle_top,,,mixed,"['hard', 'soft']","['middle_bottom', 'middle_top']","[0.8, 2.55]",delayed,,1,2,train
+T0101,mixed_double,still_then_swinging,left_bottom,right_bottom,,,mixed,"['soft', 'hard']","['left_bottom', 'right_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0102,mixed_double,still_then_swinging,left_bottom,right_bottom,,,mixed,"['soft', 'hard']","['left_bottom', 'right_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0103,mixed_double,still_then_swinging,left_bottom,right_bottom,,,mixed,"['hard', 'soft']","['left_bottom', 'right_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0104,mixed_double,still_then_swinging,left_bottom,right_bottom,,,mixed,"['hard', 'soft']","['left_bottom', 'right_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0105,mixed_double,still_then_swinging,right_bottom,middle_bottom,,,mixed,"['soft', 'hard']","['right_bottom', 'middle_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0106,mixed_double,still_then_swinging,right_bottom,middle_bottom,,,mixed,"['soft', 'hard']","['right_bottom', 'middle_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0107,mixed_double,still_then_swinging,right_bottom,middle_bottom,,,mixed,"['hard', 'soft']","['right_bottom', 'middle_bottom']","[0.8, 1.35]",fast,,1,2,train
+T0108,mixed_double,still_then_swinging,right_bottom,middle_bottom,,,mixed,"['hard', 'soft']","['right_bottom', 'middle_bottom']","[0.8, 2.55]",delayed,,1,2,train
+T0109,quad,still_then_four_moving,middle_top,right_top,middle_top,left_top,mixed,"['soft', 'hard', 'soft', 'hard']","['middle_top', 'right_top', 'middle_top', 'left_top']","[0.8, 1.35, 3.05, 3.85]",mixed_pause,,1,4,train
+T0110,quad,still_then_four_moving,middle_top,right_top,middle_top,left_top,mixed,"['hard', 'soft', 'hard', 'soft']","['middle_top', 'right_top', 'middle_top', 'left_top']","[0.8, 1.65, 2.2, 4.2]",mixed_pause,,1,4,train
+T0111,quad,still_then_four_moving,middle_top,right_top,middle_top,left_top,mixed,"['soft', 'soft', 'hard', 'hard']","['middle_top', 'right_top', 'middle_top', 'left_top']","[0.8, 2.45, 3.0, 3.8]",mixed_pause,,1,4,train
+T0112,quad,still_then_four_moving,middle_top,right_top,middle_top,left_top,mixed,"['hard', 'hard', 'soft', 'soft']","['middle_top', 'right_top', 'middle_top', 'left_top']","[0.8, 1.35, 2.25, 4.1]",mixed_pause,,1,4,train
+T0113,quad,still_then_four_moving,right_top,middle_top,right_top,middle_top,mixed,"['soft', 'hard', 'soft', 'hard']","['right_top', 'middle_top', 'right_top', 'middle_top']","[0.8, 1.65, 2.2, 4.2]",mixed_pause,,1,4,train
+T0114,quad,still_then_four_moving,right_top,middle_top,right_top,middle_top,mixed,"['hard', 'soft', 'hard', 'soft']","['right_top', 'middle_top', 'right_top', 'middle_top']","[0.8, 2.45, 3.0, 3.8]",mixed_pause,,1,4,train
+T0115,quad,still_then_four_moving,right_top,middle_top,right_top,middle_top,mixed,"['soft', 'soft', 'hard', 'hard']","['right_top', 'middle_top', 'right_top', 'middle_top']","[0.8, 1.35, 2.25, 4.1]",mixed_pause,,1,4,train
+T0116,quad,still_then_four_moving,right_top,middle_top,right_top,middle_top,mixed,"['hard', 'hard', 'soft', 'soft']","['right_top', 'middle_top', 'right_top', 'middle_top']","[0.8, 1.35, 3.05, 3.85]",mixed_pause,,1,4,train
+T0117,quad,still_then_four_moving,left_top,middle_top,left_top,middle_top,mixed,"['soft', 'hard', 'soft', 'hard']","['left_top', 'middle_top', 'left_top', 'middle_top']","[0.8, 2.45, 3.0, 3.8]",mixed_pause,,1,4,train
+T0118,quad,still_then_four_moving,left_top,middle_top,left_top,middle_top,mixed,"['hard', 'soft', 'hard', 'soft']","['left_top', 'middle_top', 'left_top', 'middle_top']","[0.8, 1.35, 2.25, 4.1]",mixed_pause,,1,4,train
+T0119,quad,still_then_four_moving,left_top,middle_top,left_top,middle_top,mixed,"['soft', 'soft', 'hard', 'hard']","['left_top', 'middle_top', 'left_top', 'middle_top']","[0.8, 1.35, 3.05, 3.85]",mixed_pause,,1,4,train
+T0120,quad,still_then_four_moving,left_top,middle_top,left_top,middle_top,mixed,"['hard', 'hard', 'soft', 'soft']","['left_top', 'middle_top', 'left_top', 'middle_top']","[0.8, 1.65, 2.2, 4.2]",mixed_pause,,1,4,train
+T0121,quad,still_then_four_moving,right_bottom,middle_top,left_bottom,right_top,mixed,"['soft', 'hard', 'soft', 'hard']","['right_bottom', 'middle_top', 'left_bottom', 'right_top']","[0.8, 1.35, 2.25, 4.1]",mixed_pause,,1,4,train
+T0122,quad,still_then_four_moving,right_bottom,middle_top,left_bottom,right_top,mixed,"['hard', 'soft', 'hard', 'soft']","['right_bottom', 'middle_top', 'left_bottom', 'right_top']","[0.8, 1.35, 3.05, 3.85]",mixed_pause,,1,4,train
+T0123,quad,still_then_four_moving,right_bottom,middle_top,left_bottom,right_top,mixed,"['soft', 'soft', 'hard', 'hard']","['right_bottom', 'middle_top', 'left_bottom', 'right_top']","[0.8, 1.65, 2.2, 4.2]",mixed_pause,,1,4,train
+T0124,quad,still_then_four_moving,right_bottom,middle_top,left_bottom,right_top,mixed,"['hard', 'hard', 'soft', 'soft']","['right_bottom', 'middle_top', 'left_bottom', 'right_top']","[0.8, 2.45, 3.0, 3.8]",mixed_pause,,1,4,train
+T0125,quad,still_then_four_moving,middle_bottom,middle_top,middle_bottom,middle_top,mixed,"['soft', 'hard', 'soft', 'hard']","['middle_bottom', 'middle_top', 'middle_bottom', 'middle_top']","[0.8, 1.35, 3.05, 3.85]",mixed_pause,,1,4,train
+T0126,quad,still_then_four_moving,middle_bottom,middle_top,middle_bottom,middle_top,mixed,"['hard', 'soft', 'hard', 'soft']","['middle_bottom', 'middle_top', 'middle_bottom', 'middle_top']","[0.8, 1.65, 2.2, 4.2]",mixed_pause,,1,4,train
+T0127,quad,still_then_four_moving,middle_bottom,middle_top,middle_bottom,middle_top,mixed,"['soft', 'soft', 'hard', 'hard']","['middle_bottom', 'middle_top', 'middle_bottom', 'middle_top']","[0.8, 2.45, 3.0, 3.8]",mixed_pause,,1,4,train
+T0128,quad,still_then_four_moving,middle_bottom,middle_top,middle_bottom,middle_top,mixed,"['hard', 'hard', 'soft', 'soft']","['middle_bottom', 'middle_top', 'middle_bottom', 'middle_top']","[0.8, 1.35, 2.25, 4.1]",mixed_pause,,1,4,train
+T0129,quad,still_then_four_moving,left_bottom,right_top,right_bottom,left_top,mixed,"['soft', 'hard', 'soft', 'hard']","['left_bottom', 'right_top', 'right_bottom', 'left_top']","[0.8, 1.65, 2.2, 4.2]",mixed_pause,,1,4,train
+T0130,quad,still_then_four_moving,left_bottom,right_top,right_bottom,left_top,mixed,"['hard', 'soft', 'hard', 'soft']","['left_bottom', 'right_top', 'right_bottom', 'left_top']","[0.8, 2.45, 3.0, 3.8]",mixed_pause,,1,4,train
+T0131,quad,still_then_four_moving,left_bottom,right_top,right_bottom,left_top,mixed,"['soft', 'soft', 'hard', 'hard']","['left_bottom', 'right_top', 'right_bottom', 'left_top']","[0.8, 1.35, 2.25, 4.1]",mixed_pause,,1,4,train
+T0132,quad,still_then_four_moving,left_bottom,right_top,right_bottom,left_top,mixed,"['hard', 'hard', 'soft', 'soft']","['left_bottom', 'right_top', 'right_bottom', 'left_top']","[0.8, 1.35, 3.05, 3.85]",mixed_pause,,1,4,train
+T0133,negative,swing_forward_back_gentle,,,,,,,,,,swing_forward_back_gentle,1,0,train
+T0134,negative,swing_forward_back_gentle,,,,,,,,,,swing_forward_back_gentle,2,0,train
+T0135,negative,swing_forward_back_gentle,,,,,,,,,,swing_forward_back_gentle,3,0,train
+T0136,negative,swing_forward_back_gentle,,,,,,,,,,swing_forward_back_gentle,4,0,train
+T0137,negative,swing_forward_back_strong,,,,,,,,,,swing_forward_back_strong,1,0,train
+T0138,negative,swing_forward_back_strong,,,,,,,,,,swing_forward_back_strong,2,0,train
+T0139,negative,swing_forward_back_strong,,,,,,,,,,swing_forward_back_strong,3,0,train
+T0140,negative,swing_forward_back_strong,,,,,,,,,,swing_forward_back_strong,4,0,train
+T0141,negative,swing_side_to_side_gentle,,,,,,,,,,swing_side_to_side_gentle,1,0,train
+T0142,negative,swing_side_to_side_gentle,,,,,,,,,,swing_side_to_side_gentle,2,0,train
+T0143,negative,swing_side_to_side_gentle,,,,,,,,,,swing_side_to_side_gentle,3,0,train
+T0144,negative,swing_side_to_side_gentle,,,,,,,,,,swing_side_to_side_gentle,4,0,train
+T0145,negative,swing_side_to_side_strong,,,,,,,,,,swing_side_to_side_strong,1,0,train
+T0146,negative,swing_side_to_side_strong,,,,,,,,,,swing_side_to_side_strong,2,0,train
+T0147,negative,swing_side_to_side_strong,,,,,,,,,,swing_side_to_side_strong,3,0,train
+T0148,negative,swing_side_to_side_strong,,,,,,,,,,swing_side_to_side_strong,4,0,train
+T0149,negative,swing_circular_twist,,,,,,,,,,swing_circular_twist,1,0,train
+T0150,negative,swing_circular_twist,,,,,,,,,,swing_circular_twist,2,0,train
+T0151,negative,swing_circular_twist,,,,,,,,,,swing_circular_twist,3,0,train
+T0152,negative,swing_circular_twist,,,,,,,,,,swing_circular_twist,4,0,train
+T0153,negative,swing_decelerating_or_reversing,,,,,,,,,,swing_decelerating_or_reversing,1,0,train
+T0154,negative,swing_decelerating_or_reversing,,,,,,,,,,swing_decelerating_or_reversing,2,0,train
+T0155,negative,swing_decelerating_or_reversing,,,,,,,,,,swing_decelerating_or_reversing,3,0,train
+T0156,negative,swing_decelerating_or_reversing,,,,,,,,,,swing_decelerating_or_reversing,4,0,train

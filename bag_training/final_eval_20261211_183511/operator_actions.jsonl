@@ -1,0 +1,46 @@
+{"event": "operator_begin", "utc": "2026-12-11T23:35:56+00:00", "pi_monotonic_s": 7072.252778769, "trial_id": "T0001"}
+{"event": "recording_start", "utc": "2026-12-11T23:37:11+00:00", "pi_monotonic_s": 7147.080249959, "trial_id": "T0001", "attempt": 1, "start_pi_s": 7147.079245286}
+{"event": "punch_cue", "utc": "2026-12-11T23:37:13+00:00", "pi_monotonic_s": 7148.730358118, "trial_id": "T0001", "event_index": 1, "cue_pi_s": 7148.729791199, "zone": "middle_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:37:18+00:00", "pi_monotonic_s": 7154.072145388, "trial_id": "T0001", "attempt": 1, "stop_pi_s": 7154.071976723, "start_pi_s": 7147.079245286, "cue_times": [7148.729791199]}
+{"event": "trial_saved", "utc": "2026-12-11T23:37:21+00:00", "pi_monotonic_s": 7157.203474566, "trial_id": "T0001", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:37:32+00:00", "pi_monotonic_s": 7167.650853209, "trial_id": "T0002", "attempt": 1, "start_pi_s": 7167.650194235}
+{"event": "punch_cue", "utc": "2026-12-11T23:37:33+00:00", "pi_monotonic_s": 7169.313130997, "trial_id": "T0002", "event_index": 1, "cue_pi_s": 7169.312961111, "zone": "middle_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:37:38+00:00", "pi_monotonic_s": 7173.979098788, "trial_id": "T0002", "attempt": 1, "stop_pi_s": 7173.978968993, "start_pi_s": 7167.650194235, "cue_times": [7169.312961111]}
+{"event": "trial_saved", "utc": "2026-12-11T23:37:41+00:00", "pi_monotonic_s": 7176.982486034, "trial_id": "T0002", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:37:52+00:00", "pi_monotonic_s": 7188.29354327, "trial_id": "T0003", "attempt": 1, "start_pi_s": 7188.292982833}
+{"event": "punch_cue", "utc": "2026-12-11T23:37:54+00:00", "pi_monotonic_s": 7189.909702951, "trial_id": "T0003", "event_index": 1, "cue_pi_s": 7189.909396807, "zone": "middle_bottom"}
+{"event": "space_stop", "utc": "2026-12-11T23:37:59+00:00", "pi_monotonic_s": 7195.141970493, "trial_id": "T0003", "attempt": 1, "stop_pi_s": 7195.141863976, "start_pi_s": 7188.292982833, "cue_times": [7189.909396807]}
+{"event": "trial_saved", "utc": "2026-12-11T23:38:02+00:00", "pi_monotonic_s": 7198.269016501, "trial_id": "T0003", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:38:11+00:00", "pi_monotonic_s": 7207.287344974, "trial_id": "T0004", "attempt": 1, "start_pi_s": 7207.287118884}
+{"event": "punch_cue", "utc": "2026-12-11T23:38:13+00:00", "pi_monotonic_s": 7208.950472457, "trial_id": "T0004", "event_index": 1, "cue_pi_s": 7208.950181849, "zone": "middle_bottom"}
+{"event": "space_stop", "utc": "2026-12-11T23:38:17+00:00", "pi_monotonic_s": 7212.776744216, "trial_id": "T0004", "attempt": 1, "stop_pi_s": 7212.776624217, "start_pi_s": 7207.287118884, "cue_times": [7208.950181849]}
+{"event": "trial_saved", "utc": "2026-12-11T23:38:20+00:00", "pi_monotonic_s": 7215.893463108, "trial_id": "T0004", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:39:06+00:00", "pi_monotonic_s": 7261.631850013, "trial_id": "T0005", "attempt": 1, "start_pi_s": 7261.631454944}
+{"event": "punch_cue", "utc": "2026-12-11T23:39:07+00:00", "pi_monotonic_s": 7263.273918844, "trial_id": "T0005", "event_index": 1, "cue_pi_s": 7263.27363068, "zone": "left_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:39:11+00:00", "pi_monotonic_s": 7266.960319075, "trial_id": "T0005", "attempt": 1, "stop_pi_s": 7266.960212021, "start_pi_s": 7261.631454944, "cue_times": [7263.27363068]}
+{"event": "trial_saved", "utc": "2026-12-11T23:39:14+00:00", "pi_monotonic_s": 7269.97018167, "trial_id": "T0005", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:39:28+00:00", "pi_monotonic_s": 7284.154843374, "trial_id": "T0006", "attempt": 1, "start_pi_s": 7284.154217993}
+{"event": "punch_cue", "utc": "2026-12-11T23:39:30+00:00", "pi_monotonic_s": 7285.826231942, "trial_id": "T0006", "event_index": 1, "cue_pi_s": 7285.826067129, "zone": "left_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:39:33+00:00", "pi_monotonic_s": 7289.387542281, "trial_id": "T0006", "attempt": 1, "stop_pi_s": 7289.387439468, "start_pi_s": 7284.154217993, "cue_times": [7285.826067129]}
+{"event": "trial_saved", "utc": "2026-12-11T23:39:37+00:00", "pi_monotonic_s": 7292.431358372, "trial_id": "T0006", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:39:45+00:00", "pi_monotonic_s": 7300.613677511, "trial_id": "T0007", "attempt": 1, "start_pi_s": 7300.613226905}
+{"event": "punch_cue", "utc": "2026-12-11T23:39:46+00:00", "pi_monotonic_s": 7302.304535343, "trial_id": "T0007", "event_index": 1, "cue_pi_s": 7302.30420118, "zone": "left_bottom"}
+{"event": "space_stop", "utc": "2026-12-11T23:39:50+00:00", "pi_monotonic_s": 7305.529533479, "trial_id": "T0007", "attempt": 1, "stop_pi_s": 7305.529466313, "start_pi_s": 7300.613226905, "cue_times": [7302.30420118]}
+{"event": "trial_saved", "utc": "2026-12-11T23:39:53+00:00", "pi_monotonic_s": 7308.50195199, "trial_id": "T0007", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:40:09+00:00", "pi_monotonic_s": 7325.336975459, "trial_id": "T0008", "attempt": 1, "start_pi_s": 7325.336544575}
+{"event": "punch_cue", "utc": "2026-12-11T23:40:11+00:00", "pi_monotonic_s": 7326.943915418, "trial_id": "T0008", "event_index": 1, "cue_pi_s": 7326.94334037, "zone": "left_bottom"}
+{"event": "space_stop", "utc": "2026-12-11T23:40:15+00:00", "pi_monotonic_s": 7330.633581148, "trial_id": "T0008", "attempt": 1, "stop_pi_s": 7330.63346176, "start_pi_s": 7325.336544575, "cue_times": [7326.94334037]}
+{"event": "trial_saved", "utc": "2026-12-11T23:40:18+00:00", "pi_monotonic_s": 7333.658605429, "trial_id": "T0008", "attempt": 1, "status": "accepted", "warning": ""}
+{"event": "recording_start", "utc": "2026-12-11T23:40:36+00:00", "pi_monotonic_s": 7352.333393167, "trial_id": "T0009", "attempt": 1, "start_pi_s": 7352.332667972}
+{"event": "punch_cue", "utc": "2026-12-11T23:40:38+00:00", "pi_monotonic_s": 7354.028370931, "trial_id": "T0009", "event_index": 1, "cue_pi_s": 7354.028207211, "zone": "right_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:40:48+00:00", "pi_monotonic_s": 7364.374236713, "trial_id": "T0009", "attempt": 1, "stop_pi_s": 7364.374132011, "start_pi_s": 7352.332667972, "cue_times": [7354.028207211]}
+{"event": "trial_saved", "utc": "2026-12-11T23:41:11+00:00", "pi_monotonic_s": 7386.834988164, "trial_id": "T0009", "attempt": 1, "status": "rejected", "warning": "IMU sample coverage <80%"}
+{"event": "recording_start", "utc": "2026-12-11T23:41:17+00:00", "pi_monotonic_s": 7393.179055979, "trial_id": "T0009", "attempt": 2, "start_pi_s": 7393.178437987}
+{"event": "punch_cue", "utc": "2026-12-11T23:41:19+00:00", "pi_monotonic_s": 7394.877427202, "trial_id": "T0009", "event_index": 1, "cue_pi_s": 7394.877266111, "zone": "right_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:41:23+00:00", "pi_monotonic_s": 7398.539415526, "trial_id": "T0009", "attempt": 2, "stop_pi_s": 7398.539297361, "start_pi_s": 7393.178437987, "cue_times": [7394.877266111]}
+{"event": "trial_saved", "utc": "2026-12-11T23:41:44+00:00", "pi_monotonic_s": 7419.831106658, "trial_id": "T0009", "attempt": 2, "status": "rejected", "warning": "IMU timestamp RX fallback"}
+{"event": "recording_start", "utc": "2026-12-11T23:41:49+00:00", "pi_monotonic_s": 7424.998631411, "trial_id": "T0009", "attempt": 3, "start_pi_s": 7424.998326304}
+{"event": "punch_cue", "utc": "2026-12-11T23:41:51+00:00", "pi_monotonic_s": 7426.649652929, "trial_id": "T0009", "event_index": 1, "cue_pi_s": 7426.649349063, "zone": "right_top"}
+{"event": "space_stop", "utc": "2026-12-11T23:41:54+00:00", "pi_monotonic_s": 7429.79954192, "trial_id": "T0009", "attempt": 3, "stop_pi_s": 7429.79943457, "start_pi_s": 7424.998326304, "cue_times": [7426.649349063]}
+{"event": "trial_saved", "utc": "2026-12-11T23:42:18+00:00", "pi_monotonic_s": 7454.215945811, "trial_id": "T0009", "attempt": 3, "status": "rejected", "warning": "IMU timestamp RX fallback"}
+{"event": "gui_exit", "utc": "2026-12-11T23:42:45+00:00", "pi_monotonic_s": 7481.107360629, "completed": 8, "total": 36}

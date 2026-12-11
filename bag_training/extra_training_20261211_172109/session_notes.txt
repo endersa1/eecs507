@@ -1,0 +1,8 @@
+Bag type and approximate mass:
+Bag mount/support/tape tension:
+Sensor orientation:
+GeoMCU gains / ADC range:
+Zone heights and circumference angles:
+Person/gloves/hand/technique:
+Power source and possible clipping:
+Other notes:

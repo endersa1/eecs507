@@ -1,0 +1,3302 @@
+[
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0001",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0002",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0003",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0004",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0005",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0006",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0007",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0008",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0009",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0010",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0011",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0012",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0013",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0014",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0015",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0016",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0017",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0018",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0019",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0020",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0021",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0022",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0023",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0024",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0025",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0026",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0027",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0028",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0029",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0030",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0031",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0032",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0033",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0034",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 2,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0035",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_steady",
+    "condition": "steady_redo",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 3,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0036",
+    "note": "Repeat clean timing calibration; hard top zones important"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0037",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0038",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0039",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "middle_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0040",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0041",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0042",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0043",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "middle_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0044",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0045",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0046",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0047",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "left_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0048",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0049",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0050",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0051",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "left_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0052",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0053",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0054",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0055",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "right_top",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0056",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0057",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "soft",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0058",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_forward_back",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0059",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "forward_back",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "single_swinging",
+    "condition": "already_swinging_side_circular",
+    "zone_1": "right_bottom",
+    "zone_2": "",
+    "intensity": "hard",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 1,
+    "split": "train",
+    "trial_id": "T0060",
+    "cue_offsets_s": [
+      1.6
+    ],
+    "swing_direction": "side_circular",
+    "note": "Start free swing before Enter; let motion continue through punch"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0061",
+    "strike_zones": [
+      "middle_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0062",
+    "strike_zones": [
+      "middle_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0063",
+    "strike_zones": [
+      "middle_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0064",
+    "strike_zones": [
+      "middle_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0065",
+    "strike_zones": [
+      "middle_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0066",
+    "strike_zones": [
+      "middle_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0067",
+    "strike_zones": [
+      "middle_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0068",
+    "strike_zones": [
+      "middle_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0069",
+    "strike_zones": [
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0070",
+    "strike_zones": [
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0071",
+    "strike_zones": [
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0072",
+    "strike_zones": [
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0073",
+    "strike_zones": [
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0074",
+    "strike_zones": [
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0075",
+    "strike_zones": [
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0076",
+    "strike_zones": [
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0077",
+    "strike_zones": [
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0078",
+    "strike_zones": [
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0079",
+    "strike_zones": [
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0080",
+    "strike_zones": [
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0081",
+    "strike_zones": [
+      "right_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0082",
+    "strike_zones": [
+      "right_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0083",
+    "strike_zones": [
+      "right_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0084",
+    "strike_zones": [
+      "right_top",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0085",
+    "strike_zones": [
+      "left_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0086",
+    "strike_zones": [
+      "left_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0087",
+    "strike_zones": [
+      "left_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "left_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0088",
+    "strike_zones": [
+      "left_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "left_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0089",
+    "strike_zones": [
+      "right_top",
+      "left_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "left_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0090",
+    "strike_zones": [
+      "right_top",
+      "left_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "left_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0091",
+    "strike_zones": [
+      "right_top",
+      "left_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_top",
+    "zone_2": "left_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0092",
+    "strike_zones": [
+      "right_top",
+      "left_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0093",
+    "strike_zones": [
+      "left_top",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0094",
+    "strike_zones": [
+      "left_top",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0095",
+    "strike_zones": [
+      "left_top",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_top",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0096",
+    "strike_zones": [
+      "left_top",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0097",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0098",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0099",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0100",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_bottom",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0101",
+    "strike_zones": [
+      "left_bottom",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_bottom",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0102",
+    "strike_zones": [
+      "left_bottom",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_bottom",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0103",
+    "strike_zones": [
+      "left_bottom",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "left_bottom",
+    "zone_2": "right_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0104",
+    "strike_zones": [
+      "left_bottom",
+      "right_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0105",
+    "strike_zones": [
+      "right_bottom",
+      "middle_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0106",
+    "strike_zones": [
+      "right_bottom",
+      "middle_bottom"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0107",
+    "strike_zones": [
+      "right_bottom",
+      "middle_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35
+    ],
+    "timing_pattern": "fast",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "mixed_double",
+    "condition": "still_then_swinging",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_bottom",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 2,
+    "split": "train",
+    "trial_id": "T0108",
+    "strike_zones": [
+      "right_bottom",
+      "middle_bottom"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.55
+    ],
+    "timing_pattern": "delayed",
+    "note": "Second hit on swinging bag; vary fast/delayed"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0109",
+    "zone_3": "middle_top",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "middle_top",
+      "right_top",
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard",
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      3.05,
+      3.85
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0110",
+    "zone_3": "middle_top",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "middle_top",
+      "right_top",
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft",
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.65,
+      2.2,
+      4.2
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0111",
+    "zone_3": "middle_top",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "middle_top",
+      "right_top",
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "soft",
+      "hard",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.45,
+      3.0,
+      3.8
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_top",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0112",
+    "zone_3": "middle_top",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "middle_top",
+      "right_top",
+      "middle_top",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "hard",
+      "soft",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      2.25,
+      4.1
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0113",
+    "zone_3": "right_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "right_top",
+      "middle_top",
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard",
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.65,
+      2.2,
+      4.2
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0114",
+    "zone_3": "right_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "right_top",
+      "middle_top",
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft",
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.45,
+      3.0,
+      3.8
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0115",
+    "zone_3": "right_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "right_top",
+      "middle_top",
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "soft",
+      "hard",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      2.25,
+      4.1
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0116",
+    "zone_3": "right_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "right_top",
+      "middle_top",
+      "right_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "hard",
+      "soft",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      3.05,
+      3.85
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0117",
+    "zone_3": "left_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "left_top",
+      "middle_top",
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard",
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.45,
+      3.0,
+      3.8
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0118",
+    "zone_3": "left_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "left_top",
+      "middle_top",
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft",
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      2.25,
+      4.1
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0119",
+    "zone_3": "left_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "left_top",
+      "middle_top",
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "soft",
+      "hard",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      3.05,
+      3.85
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_top",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0120",
+    "zone_3": "left_top",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "left_top",
+      "middle_top",
+      "left_top",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "hard",
+      "soft",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.65,
+      2.2,
+      4.2
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0121",
+    "zone_3": "left_bottom",
+    "zone_4": "right_top",
+    "strike_zones": [
+      "right_bottom",
+      "middle_top",
+      "left_bottom",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard",
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      2.25,
+      4.1
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0122",
+    "zone_3": "left_bottom",
+    "zone_4": "right_top",
+    "strike_zones": [
+      "right_bottom",
+      "middle_top",
+      "left_bottom",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft",
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      3.05,
+      3.85
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0123",
+    "zone_3": "left_bottom",
+    "zone_4": "right_top",
+    "strike_zones": [
+      "right_bottom",
+      "middle_top",
+      "left_bottom",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "soft",
+      "hard",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.65,
+      2.2,
+      4.2
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "right_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0124",
+    "zone_3": "left_bottom",
+    "zone_4": "right_top",
+    "strike_zones": [
+      "right_bottom",
+      "middle_top",
+      "left_bottom",
+      "right_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "hard",
+      "soft",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.45,
+      3.0,
+      3.8
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0125",
+    "zone_3": "middle_bottom",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top",
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard",
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      3.05,
+      3.85
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0126",
+    "zone_3": "middle_bottom",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top",
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft",
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.65,
+      2.2,
+      4.2
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0127",
+    "zone_3": "middle_bottom",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top",
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "soft",
+      "hard",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.45,
+      3.0,
+      3.8
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "middle_bottom",
+    "zone_2": "middle_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0128",
+    "zone_3": "middle_bottom",
+    "zone_4": "middle_top",
+    "strike_zones": [
+      "middle_bottom",
+      "middle_top",
+      "middle_bottom",
+      "middle_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "hard",
+      "soft",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      2.25,
+      4.1
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_bottom",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0129",
+    "zone_3": "right_bottom",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "left_bottom",
+      "right_top",
+      "right_bottom",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "hard",
+      "soft",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.65,
+      2.2,
+      4.2
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_bottom",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0130",
+    "zone_3": "right_bottom",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "left_bottom",
+      "right_top",
+      "right_bottom",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "soft",
+      "hard",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      2.45,
+      3.0,
+      3.8
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_bottom",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0131",
+    "zone_3": "right_bottom",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "left_bottom",
+      "right_top",
+      "right_bottom",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "soft",
+      "soft",
+      "hard",
+      "hard"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      2.25,
+      4.1
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "quad",
+    "condition": "still_then_four_moving",
+    "zone_1": "left_bottom",
+    "zone_2": "right_top",
+    "intensity": "mixed",
+    "negative_kind": "",
+    "repetition": 1,
+    "planned_punches": 4,
+    "split": "train",
+    "trial_id": "T0132",
+    "zone_3": "right_bottom",
+    "zone_4": "left_top",
+    "strike_zones": [
+      "left_bottom",
+      "right_top",
+      "right_bottom",
+      "left_top"
+    ],
+    "strike_intensities": [
+      "hard",
+      "hard",
+      "soft",
+      "soft"
+    ],
+    "cue_offsets_s": [
+      0.8,
+      1.35,
+      3.05,
+      3.85
+    ],
+    "timing_pattern": "mixed_pause",
+    "minimum_record_seconds": 8.0,
+    "note": "Four-hit combination with varied intensity and one long pause"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_gentle",
+    "repetition": 1,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0133",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_gentle",
+    "repetition": 2,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0134",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_gentle",
+    "repetition": 3,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0135",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_gentle",
+    "repetition": 4,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0136",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_strong",
+    "repetition": 1,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0137",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_strong",
+    "repetition": 2,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0138",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_strong",
+    "repetition": 3,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0139",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_forward_back_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_forward_back_strong",
+    "repetition": 4,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0140",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_gentle",
+    "repetition": 1,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0141",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_gentle",
+    "repetition": 2,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0142",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_gentle",
+    "repetition": 3,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0143",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_gentle",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_gentle",
+    "repetition": 4,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0144",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_strong",
+    "repetition": 1,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0145",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_strong",
+    "repetition": 2,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0146",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_strong",
+    "repetition": 3,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0147",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_side_to_side_strong",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_side_to_side_strong",
+    "repetition": 4,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0148",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_circular_twist",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_circular_twist",
+    "repetition": 1,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0149",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_circular_twist",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_circular_twist",
+    "repetition": 2,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0150",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_circular_twist",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_circular_twist",
+    "repetition": 3,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0151",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_circular_twist",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_circular_twist",
+    "repetition": 4,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0152",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_decelerating_or_reversing",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_decelerating_or_reversing",
+    "repetition": 1,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0153",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_decelerating_or_reversing",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_decelerating_or_reversing",
+    "repetition": 2,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0154",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_decelerating_or_reversing",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_decelerating_or_reversing",
+    "repetition": 3,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0155",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  },
+  {
+    "phase": "negative",
+    "condition": "swing_decelerating_or_reversing",
+    "zone_1": "",
+    "zone_2": "",
+    "intensity": "",
+    "negative_kind": "swing_decelerating_or_reversing",
+    "repetition": 4,
+    "planned_punches": 0,
+    "split": "train",
+    "trial_id": "T0156",
+    "minimum_record_seconds": 10.0,
+    "note": "10-15s of free motion with no impact during recording"
+  }
+]

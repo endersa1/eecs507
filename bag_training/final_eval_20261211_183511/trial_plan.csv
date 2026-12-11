@@ -1,0 +1,37 @@
+trial_id,phase,condition,zone_1,zone_2,zone_3,zone_4,intensity,strike_intensities,strike_zones,cue_offsets_s,timing_pattern,negative_kind,repetition,planned_punches,split
+T0001,single_swinging,already_swinging_forward_back,middle_top,,,,soft,,,[1.6],,,1,1,final_test
+T0002,single_swinging,already_swinging_forward_back,middle_top,,,,hard,,,[1.6],,,1,1,final_test
+T0003,single_swinging,already_swinging_forward_back,middle_bottom,,,,soft,,,[1.6],,,1,1,final_test
+T0004,single_swinging,already_swinging_forward_back,middle_bottom,,,,hard,,,[1.6],,,1,1,final_test
+T0005,single_swinging,already_swinging_side_circular,left_top,,,,soft,,,[1.6],,,1,1,final_test
+T0006,single_swinging,already_swinging_side_circular,left_top,,,,hard,,,[1.6],,,1,1,final_test
+T0007,single_swinging,already_swinging_side_circular,left_bottom,,,,soft,,,[1.6],,,1,1,final_test
+T0008,single_swinging,already_swinging_side_circular,left_bottom,,,,hard,,,[1.6],,,1,1,final_test
+T0009,single_swinging,already_swinging_side_circular,right_top,,,,soft,,,[1.6],,,1,1,final_test
+T0010,single_swinging,already_swinging_side_circular,right_top,,,,hard,,,[1.6],,,1,1,final_test
+T0011,single_swinging,already_swinging_side_circular,right_bottom,,,,soft,,,[1.6],,,1,1,final_test
+T0012,single_swinging,already_swinging_side_circular,right_bottom,,,,hard,,,[1.6],,,1,1,final_test
+T0013,mixed_double,still_then_swinging,middle_top,middle_top,,,mixed,"['soft', 'hard']","['middle_top', 'middle_top']","[0.8, 2.55]",,,1,2,final_test
+T0014,mixed_double,still_then_swinging,middle_top,middle_top,,,mixed,"['hard', 'soft']","['middle_top', 'middle_top']","[0.8, 2.55]",,,1,2,final_test
+T0015,mixed_double,still_then_swinging,middle_top,right_top,,,mixed,"['soft', 'hard']","['middle_top', 'right_top']","[0.8, 1.35]",,,1,2,final_test
+T0016,mixed_double,still_then_swinging,middle_top,right_top,,,mixed,"['hard', 'soft']","['middle_top', 'right_top']","[0.8, 1.35]",,,1,2,final_test
+T0017,mixed_double,still_then_swinging,middle_top,left_top,,,mixed,"['soft', 'hard']","['middle_top', 'left_top']","[0.8, 2.55]",,,1,2,final_test
+T0018,mixed_double,still_then_swinging,middle_top,left_top,,,mixed,"['hard', 'soft']","['middle_top', 'left_top']","[0.8, 2.55]",,,1,2,final_test
+T0019,mixed_double,still_then_swinging,right_top,middle_top,,,mixed,"['soft', 'hard']","['right_top', 'middle_top']","[0.8, 1.35]",,,1,2,final_test
+T0020,mixed_double,still_then_swinging,right_top,middle_top,,,mixed,"['hard', 'soft']","['right_top', 'middle_top']","[0.8, 1.35]",,,1,2,final_test
+T0021,mixed_double,still_then_swinging,left_top,middle_top,,,mixed,"['soft', 'hard']","['left_top', 'middle_top']","[0.8, 2.55]",,,1,2,final_test
+T0022,mixed_double,still_then_swinging,left_top,middle_top,,,mixed,"['hard', 'soft']","['left_top', 'middle_top']","[0.8, 2.55]",,,1,2,final_test
+T0023,mixed_double,still_then_swinging,right_top,right_top,,,mixed,"['soft', 'hard']","['right_top', 'right_top']","[0.8, 1.35]",,,1,2,final_test
+T0024,mixed_double,still_then_swinging,right_top,right_top,,,mixed,"['hard', 'soft']","['right_top', 'right_top']","[0.8, 1.35]",,,1,2,final_test
+T0025,quad,still_then_four_moving,middle_top,right_top,middle_top,left_top,mixed,"['soft', 'hard', 'soft', 'hard']","['middle_top', 'right_top', 'middle_top', 'left_top']","[0.8, 1.45, 3.15, 3.9]",,,1,4,final_test
+T0026,quad,still_then_four_moving,middle_top,right_top,middle_top,left_top,mixed,"['hard', 'soft', 'hard', 'soft']","['middle_top', 'right_top', 'middle_top', 'left_top']","[0.8, 1.45, 3.15, 3.9]",,,1,4,final_test
+T0027,quad,still_then_four_moving,right_top,middle_top,right_top,middle_top,mixed,"['soft', 'hard', 'soft', 'hard']","['right_top', 'middle_top', 'right_top', 'middle_top']","[0.8, 2.5, 3.05, 3.85]",,,1,4,final_test
+T0028,quad,still_then_four_moving,right_top,middle_top,right_top,middle_top,mixed,"['hard', 'soft', 'hard', 'soft']","['right_top', 'middle_top', 'right_top', 'middle_top']","[0.8, 2.5, 3.05, 3.85]",,,1,4,final_test
+T0029,quad,still_then_four_moving,left_top,middle_top,left_top,middle_top,mixed,"['soft', 'hard', 'soft', 'hard']","['left_top', 'middle_top', 'left_top', 'middle_top']","[0.8, 1.45, 3.15, 3.9]",,,1,4,final_test
+T0030,quad,still_then_four_moving,left_top,middle_top,left_top,middle_top,mixed,"['hard', 'soft', 'hard', 'soft']","['left_top', 'middle_top', 'left_top', 'middle_top']","[0.8, 1.45, 3.15, 3.9]",,,1,4,final_test
+T0031,quad,still_then_four_moving,right_bottom,middle_top,left_bottom,right_top,mixed,"['soft', 'hard', 'soft', 'hard']","['right_bottom', 'middle_top', 'left_bottom', 'right_top']","[0.8, 2.5, 3.05, 3.85]",,,1,4,final_test
+T0032,quad,still_then_four_moving,right_bottom,middle_top,left_bottom,right_top,mixed,"['hard', 'soft', 'hard', 'soft']","['right_bottom', 'middle_top', 'left_bottom', 'right_top']","[0.8, 2.5, 3.05, 3.85]",,,1,4,final_test
+T0033,negative,swing_forward_back_strong,,,,,,,,,,swing_forward_back_strong,1,0,final_test
+T0034,negative,swing_side_to_side_strong,,,,,,,,,,swing_side_to_side_strong,1,0,final_test
+T0035,negative,swing_circular_twist,,,,,,,,,,swing_circular_twist,1,0,final_test
+T0036,negative,swing_decelerating_or_reversing,,,,,,,,,,swing_decelerating_or_reversing,1,0,final_test

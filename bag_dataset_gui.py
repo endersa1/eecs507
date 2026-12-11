@@ -5,6 +5,8 @@ Run on Raspberry Pi in geoscope-gateway venv:
     python bag_dataset_gui.py --dry-run
     python bag_dataset_gui.py --pilot
     python bag_dataset_gui.py --trial-run  # exactly 3 trials with plots at end
+    python bag_dataset_gui.py --extra-training # 156 new recordings, including 36 steady redos
+    python bag_dataset_gui.py --final-eval    # separate-day 36-trial evaluation; never train on it
     python bag_dataset_gui.py
     python bag_dataset_gui.py --resume ~/bag_training/dataset_YYYYMMDD_HHMMSS
 
@@ -16,7 +18,11 @@ Protocol:
 - Singles: 3 soft + 3 hard per zone, separately for held-steady and free-after-hit.
 - Doubles: 6*6 ORDERED zone pairs (INCLUDING same-zone repeats), each with 2 soft + 2 hard trials.
   Both strikes use the trial strength; cue separation ~1.1 sec.
-- 80 no-punch clips across seven types of bag motion.
+- 80 no-punch clips across seven types of bag motion in the ORIGINAL plan.
+- EXTRA-TRAINING plan collects 36 steady redos, 24 already-swinging singles,
+  48 mixed-intensity doubles, 24 four-punch sequences and 24 moving negatives;
+  NO stationary/no-contact negative clips in this new plan.
+- FINAL-EVAL is a separate, 36-trial session for untouched evaluation.
 - --trial-run records exactly: middle_top still, middle_top swing,
   middle_top -> middle_right double. middle_right is a trial-run-only
   position (not part of the six-zone main training protocol).
@@ -66,7 +72,6 @@ MAX_SYNC_RTT_US = 10_000
 MAX_SYNC_AGE_SECONDS = 40
 RANDOM_SEED = 473507
 INCLUDE_SAME_ZONE_DOUBLES = True   # Include repeats such as middle_top -> middle_top
-CLIP_WARNING_PCT = 2.0
 
 # All strikes are grouped ONLY by zone and intensity, not by technique.
 # E.g., jab-jab and jab-cross into middle_top count as the same zone-pair.
@@ -94,6 +99,7 @@ NEGATIVE_COUNTS = {
 }
 # GUI: after pressing Space, look for a continuous 1s of IMU-confirmed stillness.
 STILL_SECONDS = 1.0
+CLIP_WARNING_PCT = 5.0  # warn if >5% of samples are at/near ADC rails
 STILL_WINDOW_SECONDS = 0.45
 STILL_GYRO_RMS_MAX = 0.11         # rad/s, includes board gyro bias
 STILL_ACCEL_STD_MAX = 0.45        # m/s^2, acceleration variation
@@ -101,6 +107,10 @@ STILL_IMU_MAX_AGE_SECONDS = 0.5
 MIN_RECORD_SECONDS = 3.5         # at least a couple seconds after the punch cue
 MIN_POST_LAST_CUE_S = 2.0      # ensure data after the last hit in a double
 MIN_NEGATIVE_SECONDS = 4.0
+EXTRA_NEGATIVE_SECONDS = 10.0        # longer 10-15 s no-punch motion recordings
+SWINGING_PREHIT_CUE_S = 1.6          # motion already underway before punch
+FAST_DOUBLE_GAP_S = 0.55
+SLOW_DOUBLE_GAP_S = 1.75
 MAX_RECORD_SECONDS = 60.0      # protection against excessively long clips
 FIRST_CUE_GUI_S = 0.8           # approximate cues, NOT true contacts
 SECOND_CUE_GUI_S = 1.9         # second punch approx 1.1s later
@@ -115,9 +125,10 @@ IMU_TOPIC = "geoscope/imu/bag-1"
 
 TRIAL_FIELDS = (
     "trial_id", "attempt", "status", "split", "phase", "condition", "zone_1", "zone_2",
-    "intensity", "negative_kind", "planned_punches", "punch_type_1", "punch_type_2",
+    "zone_3", "zone_4", "intensity", "intensity_1", "intensity_2", "intensity_3", "intensity_4",
+    "negative_kind", "planned_punches", "punch_type_1", "punch_type_2",
     "trial_start_wall_utc", "trial_start_pi_s", "trial_end_pi_s",
-    "cue_1_pi_s", "cue_2_pi_s", "observed_motion", "notes", "data_dir",
+    "cue_1_pi_s", "cue_2_pi_s", "cue_3_pi_s", "cue_4_pi_s", "observed_motion", "notes", "data_dir",
     "g1_samples", "g2_samples", "g3_samples", "imu_samples",
     "g1_sync_fraction", "g2_sync_fraction", "g3_sync_fraction", "imu_sync_fraction",
     "g1_clip_pct", "g2_clip_pct", "g3_clip_pct", "quality_warning",
@@ -159,13 +170,36 @@ def trial_name(n):
     return f"T{n:04d}"
 
 
-def make_trial(phase, condition, zone1="", zone2="", intensity="", kind="", rep=1):
-    return dict(
+def make_trial(phase, condition, zone1="", zone2="", intensity="", kind="", rep=1, **extras):
+    tr = dict(
         phase=phase, condition=condition, zone_1=zone1, zone_2=zone2,
         intensity=intensity, negative_kind=kind, repetition=rep,
-        planned_punches=(0 if phase == "negative" else 2 if phase == "double" else 1),
+        planned_punches=(0 if phase == "negative" else
+                         4 if phase == "quad" else 2 if phase in ("double", "mixed_double") else 1),
         split="train", trial_id="",
     )
+    tr.update(extras)
+    return tr
+
+
+def strike_zones(tr):
+    """Locations in actual cue order; also supports original 1-/2-punch plans."""
+    if "strike_zones" in tr:
+        return list(tr["strike_zones"])
+    return [x for x in (tr.get("zone_1", ""), tr.get("zone_2", "")) if x]
+
+
+def strike_intensities(tr):
+    if "strike_intensities" in tr:
+        return list(tr["strike_intensities"])
+    return [tr.get("intensity", "")] * tr["planned_punches"]
+
+
+def cue_offsets(tr):
+    if "cue_offsets_s" in tr:
+        return list(tr["cue_offsets_s"])
+    return ([FIRST_CUE_GUI_S, SECOND_CUE_GUI_S] if tr["planned_punches"] == 2
+            else [FIRST_CUE_GUI_S] if tr["planned_punches"] == 1 else [])
 
 
 def build_plan(pilot=False):
@@ -278,11 +312,147 @@ def build_trial_run_plan():
     return trials
 
 
+# Six strike-zone pairs, deliberately emphasizing hard impacts near the top.
+# Same-location doubles are preserved, so jab/jab and jab/cross at middle_top
+# share the zone label rather than being given technique labels.
+EXTRA_MIXED_PAIRS = (
+    ("middle_top", "middle_top"), ("middle_top", "right_top"),
+    ("middle_top", "left_top"), ("right_top", "middle_top"),
+    ("left_top", "middle_top"), ("right_top", "right_top"),
+    ("left_top", "left_top"), ("right_top", "left_bottom"),
+    ("left_top", "right_bottom"), ("middle_bottom", "middle_top"),
+    ("left_bottom", "right_bottom"), ("right_bottom", "middle_bottom"),
+)
+
+EXTRA_FOUR_SEQUENCES = (
+    ("middle_top", "right_top", "middle_top", "left_top"),
+    ("right_top", "middle_top", "right_top", "middle_top"),
+    ("left_top", "middle_top", "left_top", "middle_top"),
+    ("right_bottom", "middle_top", "left_bottom", "right_top"),
+    ("middle_bottom", "middle_top", "middle_bottom", "middle_top"),
+    ("left_bottom", "right_top", "right_bottom", "left_top"),
+)
+EXTRA_FOUR_PATTERNS = (
+    ("soft", "hard", "soft", "hard"),
+    ("hard", "soft", "hard", "soft"),
+    ("soft", "soft", "hard", "hard"),
+    ("hard", "hard", "soft", "soft"),
+)
+EXTRA_MOVING_NEGATIVE_COUNTS = {
+    "swing_forward_back_gentle": 4,
+    "swing_forward_back_strong": 4,
+    "swing_side_to_side_gentle": 4,
+    "swing_side_to_side_strong": 4,
+    "swing_circular_twist": 4,
+    "swing_decelerating_or_reversing": 4,
+}
+
+
+def build_extra_plan():
+    """New training session; completely separate from original 296-trial plan.
+
+    Counts: 36 held-steady redos + 24 already-swinging singles + 48 mixed
+    doubles + 24 four-punch strings + 24 MOVING negatives = 156 trials.
+    All labeled TRAIN; use --final-eval on another day for untouched testing.
+    """
+    plan = []
+    # Repeat steady singles FIRST, minimizing bag-restraint setup changes.
+    for z in ZONES:
+        for intensity in INTENSITIES:
+            for rep in (1, 2, 3):
+                plan.append(make_trial("single_steady", "steady_redo", zone1=z,
+                                       intensity=intensity, rep=rep,
+                                       note="Repeat clean timing calibration; hard top zones important"))
+    # One impact with bag ALREADY moving. Two motion patterns per zone/strength.
+    for z in ZONES:
+        for intensity in INTENSITIES:
+            for direction in ("forward_back", "side_circular"):
+                plan.append(make_trial(
+                    "single_swinging", "already_swinging_" + direction, zone1=z,
+                    intensity=intensity, cue_offsets_s=[SWINGING_PREHIT_CUE_S],
+                    swing_direction=direction, rep=1,
+                    note="Start free swing before Enter; let motion continue through punch"))
+    # 12 representative ordered pairs, soft-hard and hard-soft, fast and delayed.
+    for z1, z2 in EXTRA_MIXED_PAIRS:
+        for strengths in (("soft", "hard"), ("hard", "soft")):
+            for gap_name, gap in (("fast", FAST_DOUBLE_GAP_S),
+                                  ("delayed", SLOW_DOUBLE_GAP_S)):
+                plan.append(make_trial(
+                    "mixed_double", "still_then_swinging", z1, z2, "mixed", rep=1,
+                    strike_zones=[z1, z2], strike_intensities=list(strengths),
+                    cue_offsets_s=[FIRST_CUE_GUI_S, round(FIRST_CUE_GUI_S + gap, 2)],
+                    timing_pattern=gap_name, note="Second hit on swinging bag; vary fast/delayed"))
+    # Four-punch bursts: vary both intensities and where the long pause occurs.
+    for sequence_index, zones in enumerate(EXTRA_FOUR_SEQUENCES):
+        for pattern_index, strengths in enumerate(EXTRA_FOUR_PATTERNS):
+            gap_pattern = [(0.55, 1.70, 0.80), (0.85, 0.55, 2.00),
+                           (1.65, 0.55, 0.80), (0.55, 0.90, 1.85)][
+                               (sequence_index + pattern_index) % 4]
+            offsets = [FIRST_CUE_GUI_S]
+            for gap in gap_pattern:
+                offsets.append(round(offsets[-1] + gap, 2))
+            plan.append(make_trial(
+                "quad", "still_then_four_moving", zones[0], zones[1], "mixed", rep=1,
+                zone_3=zones[2], zone_4=zones[3],
+                strike_zones=list(zones), strike_intensities=list(strengths),
+                cue_offsets_s=offsets, timing_pattern="mixed_pause",
+                minimum_record_seconds=max(8.0, offsets[-1] + MIN_POST_LAST_CUE_S),
+                note="Four-hit combination with varied intensity and one long pause"))
+    # No still/no-contact negatives: moving recordings ONLY, 10-15s each.
+    for kind, count in EXTRA_MOVING_NEGATIVE_COUNTS.items():
+        for rep in range(1, count + 1):
+            plan.append(make_trial("negative", kind, kind=kind, rep=rep,
+                                   minimum_record_seconds=EXTRA_NEGATIVE_SECONDS,
+                                   note="10-15s of free motion with no impact during recording"))
+    for n, tr in enumerate(plan, 1):
+        tr["trial_id"] = trial_name(n)
+        tr["split"] = "train"
+    assert len(plan) == 156
+    return plan
+
+
+def build_final_eval_plan():
+    """New-session held-out set. Never use to tune the model."""
+    plan = []
+    # 12 already-moving singles, guaranteeing three hard TOP-zone samples.
+    for z in ZONES:
+        for intensity in INTENSITIES:
+            direction = "side_circular" if z.startswith(("left", "right")) else "forward_back"
+            plan.append(make_trial("single_swinging", "already_swinging_" + direction,
+                                   zone1=z, intensity=intensity, swing_direction=direction,
+                                   cue_offsets_s=[SWINGING_PREHIT_CUE_S]))
+    # Six fresh pairs in both intensity orders, one fast and one delayed by pair.
+    for i, (z1, z2) in enumerate(EXTRA_MIXED_PAIRS[:6]):
+        for intensities in (("soft", "hard"), ("hard", "soft")):
+            gap = FAST_DOUBLE_GAP_S if i % 2 else SLOW_DOUBLE_GAP_S
+            plan.append(make_trial("mixed_double", "still_then_swinging", z1, z2, "mixed",
+                                   strike_zones=[z1, z2], strike_intensities=list(intensities),
+                                   cue_offsets_s=[FIRST_CUE_GUI_S, round(FIRST_CUE_GUI_S + gap, 2)]))
+    # Four distinct zone patterns x two intensity patterns = eight four-punch trials.
+    for i, zones in enumerate(EXTRA_FOUR_SEQUENCES[:4]):
+        for strengths in EXTRA_FOUR_PATTERNS[:2]:
+            offsets = [0.8, 1.45, 3.15, 3.9] if i % 2 == 0 else [0.8, 2.5, 3.05, 3.85]
+            plan.append(make_trial("quad", "still_then_four_moving", zones[0], zones[1], "mixed",
+                                   zone_3=zones[2], zone_4=zones[3], strike_zones=list(zones),
+                                   strike_intensities=list(strengths), cue_offsets_s=offsets,
+                                   minimum_record_seconds=8.0))
+    for kind in ("swing_forward_back_strong", "swing_side_to_side_strong",
+                 "swing_circular_twist", "swing_decelerating_or_reversing"):
+        plan.append(make_trial("negative", kind, kind=kind,
+                               minimum_record_seconds=EXTRA_NEGATIVE_SECONDS))
+    for n, tr in enumerate(plan, 1):
+        tr["trial_id"] = trial_name(n)
+        tr["split"] = "final_test"
+    assert len(plan) == 36
+    return plan
+
+
 def plan_summary(plan):
     return {
         "trials": len(plan),
         "single": sum(p["planned_punches"] == 1 for p in plan),
         "double": sum(p["planned_punches"] == 2 for p in plan),
+        "quadruple": sum(p["planned_punches"] == 4 for p in plan),
         "negative": sum(p["planned_punches"] == 0 for p in plan),
         "punches": sum(p["planned_punches"] for p in plan),
         "splits": dict(Counter(p["split"] for p in plan)),
@@ -292,18 +462,17 @@ def plan_summary(plan):
 def short_description(tr):
     if tr["phase"] == "negative":
         return f"NO PUNCH / {tr['negative_kind'].replace('_', ' ')}"
-    if tr["phase"] == "double":
-        return f"DOUBLE / {tr['zone_1']} -> {tr['zone_2']} / {tr['intensity'].upper()}"
-    state = "BAG HELD STEADY" if tr["phase"] == "single_steady" else "BAG FREE AFTER IMPACT"
-    return f"SINGLE / {tr['zone_1']} / {tr['intensity'].upper()} / {state}"
+    hits = " → ".join(f"{z} ({strength})" for z, strength in
+                      zip(strike_zones(tr), strike_intensities(tr)))
+    return f"{tr['phase'].upper()} / {hits} / {tr['condition']}"
 
 
 def instructions(tr):
     if tr["phase"] == "negative":
         if tr["negative_kind"] == "stationary":
             return "Bag fully still. Do NOT hit or touch it during recording."
-        if tr["negative_kind"] == "twist":
-            return "Twist/release bag just BEFORE recording; do NOT touch it during recording."
+        if "twist" in tr["negative_kind"]:
+            return "Start circular/twisting motion before recording; release. No punches or contact during capture."
         if tr["negative_kind"] == "swing_decelerating_or_reversing":
             return "Swing bag before recording; include gradual slowing/turnaround with NO contact."
         axis = "FORWARD/BACK" if "forward_back" in tr["negative_kind"] else "SIDE/TO-SIDE"
@@ -313,8 +482,16 @@ def instructions(tr):
         return "Keep bag STEADY through impact and after. Have support safely clear of strike path."
     if tr["phase"] == "single_release":
         return "Bag still before impact; NO RESTRAINT at strike. Let it swing afterward."
+    if tr["phase"] == "single_swinging":
+        return ("First make the bag swing " + tr.get("swing_direction", "as indicated").replace("_", " ") +
+                ". When it is already swinging, press ENTER; punch at the cue. No contact before cue.")
+    if tr["phase"] == "mixed_double":
+        return ("Start STILL. Punch twice at the shown intensities; " +
+                f"timing: {tr.get('timing_pattern', 'specified')} gap, then keep recording 2s.")
+    if tr["phase"] == "quad":
+        return "Start STILL. Punch 4 times at the shown zones/intensities and cues; leave the displayed pauses."
     return ("Start with the bag STILL. Hit the FIRST location on cue 1, "
-            "then hit the SECOND location ~1.1s later while bag is MOVING; same intensity both.")
+            "then the SECOND location ~1.1s later while bag is MOVING; same intensity both.")
 
 
 def parse_type_labels(value, n):
@@ -665,17 +842,17 @@ def record_trial(stream, tr):
     # All timestamps are in the Pi's monotonic clock; observed contact time is unknown.
     cue_times = []
     if tr["planned_punches"]:
-        cues = [(FIRST_CUE_SECONDS, tr["zone_1"])]
-        if tr["planned_punches"] == 2:
-            cues.append((SECOND_CUE_SECONDS, tr["zone_2"]))
-        for i, (cue_rel, zone) in enumerate(cues, 1):
+        hits = zip(cue_offsets(tr), strike_zones(tr), strike_intensities(tr))
+        for i, (cue_rel, zone, strength) in enumerate(hits, 1):
             sleep_until(t0 + cue_rel)
             actual_cue = time.monotonic()
             cue_times.append(actual_cue)
-            print(f"\a  PUNCH {i} NOW: {zone.upper()} / {tr['intensity'].upper()}", flush=True)
+            print(f"\a  PUNCH {i} NOW: {zone.upper()} / {strength.upper()}", flush=True)
     else:
-        print("  NO PUNCHES. Keep bag moving freely or stationary as instructed.", flush=True)
-    sleep_until(t0 + TRIAL_SECONDS)
+        print("  NO PUNCHES. Keep bag moving freely as instructed.", flush=True)
+    duration = max(TRIAL_SECONDS, (cue_offsets(tr)[-1] + MIN_POST_LAST_CUE_S)
+                   if tr["planned_punches"] else tr.get("minimum_record_seconds", MIN_NEGATIVE_SECONDS))
+    sleep_until(t0 + duration)
     t1 = time.monotonic()
     print("  DONE. Receiving the final GeoMCU batches...", flush=True)
     time.sleep(PACKET_DRAIN_SECONDS)
@@ -702,10 +879,17 @@ def record_metadata(run, tr, attempt, t0, t1, cues, result, status, types=None, 
     row.update({k: tr[k] for k in
                 ("trial_id", "split", "phase", "condition", "zone_1", "zone_2",
                  "intensity", "negative_kind", "planned_punches")})
+    zones, strengths = strike_zones(tr), strike_intensities(tr)
+    for k in range(min(4, len(zones))):
+        if k >= 2:
+            row[f"zone_{k+1}"] = zones[k]
+        row[f"intensity_{k+1}"] = strengths[k]
     row.update(attempt=attempt, status=status, trial_start_wall_utc=start_wall_utc or stamp_utc(),
                trial_start_pi_s=f"{t0:.6f}", trial_end_pi_s=f"{t1:.6f}",
                cue_1_pi_s=f"{cues[0]:.6f}" if cues else "",
                cue_2_pi_s=f"{cues[1]:.6f}" if len(cues) > 1 else "",
+               cue_3_pi_s=f"{cues[2]:.6f}" if len(cues) > 2 else "",
+               cue_4_pi_s=f"{cues[3]:.6f}" if len(cues) > 3 else "",
                observed_motion=motion, notes=notes)
     row.update(result)
     types = types or ["unknown"] * tr["planned_punches"]
@@ -714,13 +898,13 @@ def record_metadata(run, tr, attempt, t0, t1, cues, result, status, types=None, 
     append_csv(run / "trials.csv", TRIAL_FIELDS, row)
     if status == "accepted":
         for k, cue in enumerate(cues):
-            event_state = ("still" if tr["phase"] in ("single_steady", "single_release") or k == 0
-                           else "swinging_expected")
+            event_state = ("swinging_expected" if tr["phase"] == "single_swinging" or k > 0
+                           else "still_expected")
             append_csv(run / "events.csv", EVENT_FIELDS, {
                 "trial_id": tr["trial_id"], "attempt": attempt, "event_index": k + 1,
                 "split": tr["split"], "phase": tr["phase"],
-                "zone": tr["zone_1"] if k == 0 else tr["zone_2"],
-                "intensity": tr["intensity"], "punch_type": types[k],
+                "zone": zones[k],
+                "intensity": strengths[k], "punch_type": types[k],
                 "bag_state_at_cue": event_state, "cue_pi_s": f"{cue:.6f}",
                 "cue_rel_s": f"{cue-t0:.6f}",
                 "verified_impact_pi_s": "", "verified_impact_relative_s": "",
@@ -738,14 +922,20 @@ def session_setup(args):
         plan = json.loads(plan_path.read_text())
         print(f"[RESUME] Session {run}")
     else:
-        run = OUTPUT_ROOT / (("trialrun_" if args.trial_run else "pilot_" if args.pilot else "dataset_") + datetime.now().strftime("%Y%m%d_%H%M%S"))
+        prefix = ("trialrun_" if args.trial_run else "pilot_" if args.pilot else
+                  "extra_training_" if args.extra_training else "final_eval_" if args.final_eval else "dataset_")
+        run = OUTPUT_ROOT / (prefix + datetime.now().strftime("%Y%m%d_%H%M%S"))
         if run.exists():
             raise FileExistsError(run)
         run.mkdir(parents=True)
-        plan = build_trial_run_plan() if args.trial_run else build_plan(pilot=args.pilot)
+        plan = (build_trial_run_plan() if args.trial_run else
+                build_extra_plan() if args.extra_training else
+                build_final_eval_plan() if args.final_eval else
+                build_plan(pilot=args.pilot))
         write_json_atomic(run / "trial_plan.json", plan)
         with (run / "trial_plan.csv").open("w", newline="", encoding="utf-8") as f:
-            fields = ("trial_id", "phase", "condition", "zone_1", "zone_2", "intensity",
+            fields = ("trial_id", "phase", "condition", "zone_1", "zone_2", "zone_3", "zone_4",
+                      "intensity", "strike_intensities", "strike_zones", "cue_offsets_s", "timing_pattern",
                       "negative_kind", "repetition", "planned_punches", "split")
             writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
             writer.writeheader()
@@ -753,6 +943,8 @@ def session_setup(args):
         write_json_atomic(run / "protocol.json", {
             "created_utc": stamp_utc(), "plan_seed": RANDOM_SEED,
             "trial_run": bool(args.trial_run),
+            "extra_training": bool(args.extra_training),
+            "final_eval": bool(args.final_eval),
             "trial_run_note": ("middle_right is a trial-run-only location; not one of the six training zones"
                                if args.trial_run else ""),
             "zones": list(ZONES), "zone_note": "middle=front center, left/right=two side regions",
@@ -784,7 +976,9 @@ def session_setup(args):
 # ============================= TK GUI ==============================
 
 def group_key(tr):
-    return (tr["phase"], tr["zone_1"], tr["zone_2"], tr["intensity"], tr["negative_kind"])
+    return (tr["phase"], tr["zone_1"], tr["zone_2"], tr["intensity"], tr["negative_kind"],
+            tr.get("condition", ""), tuple(strike_zones(tr)), tuple(strike_intensities(tr)),
+            tr.get("timing_pattern", ""))
 
 
 def nice_zone(value):
@@ -793,11 +987,13 @@ def nice_zone(value):
 
 def phase_type(tr):
     return {"single_steady": "STILL", "single_release": "SWING",
-            "double": "DOUBLE", "negative": "NO PUNCH"}[tr["phase"]]
+            "single_swinging": "ALREADY SWINGING", "double": "DOUBLE",
+            "mixed_double": "MIXED DOUBLE", "quad": "FOUR PUNCHES",
+            "negative": "NO PUNCH"}[tr["phase"]]
 
 
 def requires_rest_after(tr):
-    return tr["phase"] in ("single_release", "double") or (
+    return tr["phase"] in ("single_release", "single_swinging", "double", "mixed_double", "quad") or (
         tr["phase"] == "negative" and tr["negative_kind"] != "stationary")
 
 
@@ -853,8 +1049,8 @@ class BagDatasetGUI:
 
         root.title("Smart Bag | Guided Dataset Collection")
         root.configure(bg=self.CREAM)
-        root.geometry("1100x710")
-        root.minsize(850, 625)
+        root.geometry("1120x825")
+        root.minsize(850, 690)
         root.bind_all("<space>", self.space)
         root.bind_all("<Return>", self.enter)
         root.bind_all("<p>", self.pause)
@@ -888,6 +1084,10 @@ class BagDatasetGUI:
                                      font=("DejaVu Sans", 25), fg=self.DARK,
                                      bg=self.CREAM, anchor="w")
         self.punch2_label.pack(fill="x", pady=7)
+        self.punch3_label = tk.Label(content, text="", font=("DejaVu Sans", 22),
+                                     fg=self.DARK, bg=self.CREAM, anchor="w")
+        self.punch4_label = tk.Label(content, text="", font=("DejaVu Sans", 22),
+                                     fg=self.DARK, bg=self.CREAM, anchor="w")
         self.intensity_label = tk.Label(content, text="INTENSITY: Soft",
                                        font=("DejaVu Sans", 25), fg=self.DARK,
                                        bg=self.CREAM, anchor="w")
@@ -963,6 +1163,8 @@ class BagDatasetGUI:
             self.type_label.config(text="ALL SELECTED TRIALS COMPLETE")
             self.punch1_label.config(text="")
             self.punch2_label.config(text="")
+            self.punch3_label.pack_forget()
+            self.punch4_label.pack_forget()
             self.intensity_label.config(text="")
             self.group_label.config(text=f"SAVED: {accepted} / {len(self.plan)}")
             self.detail_label.config(text="Data stored in: " + str(self.run))
@@ -972,16 +1174,30 @@ class BagDatasetGUI:
             if tr["phase"] == "negative":
                 self.punch1_label.config(text="NO PUNCH CONDITION: " + nice_zone(tr["negative_kind"]))
                 self.punch2_label.config(text="PUNCH 2: None")
+                self.punch3_label.pack_forget()
+                self.punch4_label.pack_forget()
                 self.intensity_label.config(text="INTENSITY: None")
             else:
-                self.punch1_label.config(text="PUNCH 1: " + nice_zone(tr["zone_1"]))
-                self.punch2_label.config(text="PUNCH 2: " + nice_zone(tr["zone_2"]))
-                self.intensity_label.config(text="INTENSITY: " + tr["intensity"].upper())
+                zones, strengths = strike_zones(tr), strike_intensities(tr)
+                self.punch1_label.config(text="PUNCH 1: " + nice_zone(zones[0]) +
+                                         "  —  " + strengths[0].upper())
+                self.punch2_label.config(text=("PUNCH 2: " + nice_zone(zones[1]) +
+                                               "  —  " + strengths[1].upper()) if len(zones) > 1
+                                               else "PUNCH 2: None")
+                for index, label in ((2, self.punch3_label), (3, self.punch4_label)):
+                    if len(zones) > index:
+                        label.config(text=f"PUNCH {index+1}: " + nice_zone(zones[index]) +
+                                     "  —  " + strengths[index].upper())
+                        if not label.winfo_manager():
+                            label.pack(fill="x", pady=3, before=self.intensity_label)
+                    else:
+                        label.pack_forget()
+                self.intensity_label.config(text="INTENSITIES: " + " → ".join(s.upper() for s in strengths))
             done, total = self.group_done()
             self.group_label.config(text=f"COMPLETED: {done} / {total}")
             self.detail_label.config(text=instructions(tr))
         # Button presentation
-        if self.phase in ("WAIT_SETUP", "READY_NEGATIVE"):
+        if self.phase in ("WAIT_SETUP", "READY_NEGATIVE", "READY_SWINGING"):
             self.action_button.config(text="BEGIN  [ENTER]", state="normal")
         elif self.phase == "REVIEW":
             self.action_button.config(text="ACCEPT WARNING  [ENTER]", state="normal")
@@ -1007,7 +1223,7 @@ class BagDatasetGUI:
         if self.phase == "WAIT_SETUP":
             self.log("operator_begin", trial_id=self.tr["trial_id"] if self.tr else "")
             self.prepare_next(force_gate=self.stop_requires_still)
-        elif self.phase == "READY_NEGATIVE":
+        elif self.phase in ("READY_NEGATIVE", "READY_SWINGING"):
             self.start_recording()
 
     def enter(self, event=None):
@@ -1059,7 +1275,7 @@ class BagDatasetGUI:
             self.status_label.config(text="WAITING FOR SENSOR DATA")
             self.substatus_label.config(text="Offline: " + ", ".join(missing))
             return
-        if force_gate or (self.tr["phase"] in ("single_release", "double") and self.last_tr is None):
+        if force_gate or (self.tr["phase"] in ("single_release", "single_swinging", "double", "mixed_double", "quad") and self.last_tr is None):
             self.phase = "WAIT_STILL"
             self.still_since = None
             self.status_label.config(text="STOP THE BAG — waiting for 1.0s stillness")
@@ -1067,6 +1283,10 @@ class BagDatasetGUI:
             self.phase = "READY_NEGATIVE"
             self.status_label.config(text="PREPARE BAG MOTION, THEN PRESS ENTER")
             self.substatus_label.config(text="Start or release the bag into the named motion, then hit Enter to begin recording; Space ends recording.")
+        elif self.tr["phase"] == "single_swinging":
+            self.phase = "READY_SWINGING"
+            self.status_label.config(text="GET BAG SWINGING, THEN PRESS ENTER")
+            self.substatus_label.config(text="You will hear a punch cue ~1.6 seconds after Enter. Do not strike before that cue.")
         else:
             self.start_countdown()
         self.refresh()
@@ -1093,9 +1313,7 @@ class BagDatasetGUI:
         self.start_wall = stamp_utc()
         self.cues = []
         self.cue_index = 0
-        self.cue_plan = [] if self.tr["phase"] == "negative" else [FIRST_CUE_GUI_S]
-        if self.tr["phase"] == "double":
-            self.cue_plan.append(SECOND_CUE_GUI_S)
+        self.cue_plan = cue_offsets(self.tr)
         self.record_started = self.t0
         self.phase = "RECORDING"
         self.status_label.config(text="RECORDING — press SPACE to STOP")
@@ -1113,11 +1331,12 @@ class BagDatasetGUI:
 
     def cue(self):
         idx = self.cue_index
-        target = self.tr["zone_1"] if idx == 0 else self.tr["zone_2"]
+        target = strike_zones(self.tr)[idx]
+        strength = strike_intensities(self.tr)[idx]
         at = time.monotonic()
         self.cues.append(at)
         self.cue_index += 1
-        msg = f"PUNCH {idx + 1} NOW — {nice_zone(target).upper()}"
+        msg = f"PUNCH {idx + 1} NOW — {nice_zone(target).upper()} — {strength.upper()}"
         self.status_label.config(text=msg)
         self.substatus_label.config(text="Press SPACE after the sequence finishes and you want to end this recording.")
         self.log("punch_cue", trial_id=self.tr["trial_id"], event_index=idx+1,
@@ -1146,8 +1365,9 @@ class BagDatasetGUI:
     def handle_result(self, result):
         warnings = result.get("quality_warning", "")
         duration = self.t1-self.t0
-        minimum = (MIN_NEGATIVE_SECONDS if self.tr["phase"] == "negative" else
-                   max(MIN_RECORD_SECONDS, self.cue_plan[-1] + MIN_POST_LAST_CUE_S))
+        minimum = self.tr.get("minimum_record_seconds") or (
+            MIN_NEGATIVE_SECONDS if self.tr["phase"] == "negative" else
+            max(MIN_RECORD_SECONDS, self.cue_plan[-1] + MIN_POST_LAST_CUE_S))
         if duration < minimum:
             warnings = (warnings + "; " if warnings else "") + (
                 f"Recording too short ({duration:.1f}s; aim for ≥{minimum:.1f}s)")
@@ -1232,6 +1452,10 @@ class BagDatasetGUI:
             self.phase = "READY_NEGATIVE"
             self.status_label.config(text="PREPARE NO-PUNCH CONDITION — press ENTER")
             self.substatus_label.config(text="Create the specified motion, release the bag, then press ENTER and record the free swing.")
+        elif self.tr["phase"] == "single_swinging":
+            self.phase = "READY_SWINGING"
+            self.status_label.config(text="START BAG SWINGING — press ENTER when moving")
+            self.substatus_label.config(text="Recording must include swinging BEFORE the single punch. Hit on the audio cue.")
         else:
             self.start_countdown()
         self.refresh()
@@ -1488,22 +1712,32 @@ def main():
     parser.add_argument("--pilot", action="store_true", help="Separate 10-trial equipment pilot")
     parser.add_argument("--trial-run", action="store_true",
                         help="Three live trials (still, swing, double), then show data graphs")
+    parser.add_argument("--extra-training", action="store_true",
+                        help="156 additional training trials including 36 steady redos, mixed-intensity doubles, 4-hit sequences and moving negatives")
+    parser.add_argument("--final-eval", action="store_true",
+                        help="36 separate-day held-out trials, never mix into model training")
     parser.add_argument("--resume", type=Path, help="Resume an existing dataset directory")
     parser.add_argument("--block", default="all",
-                        choices=("all", "negative", "single_steady", "single_release", "double"),
+                        choices=("all", "negative", "single_steady", "single_release", "single_swinging",
+                                 "double", "mixed_double", "quad"),
                         help="Only record one selected experiment block")
     args = parser.parse_args()
-    if sum(bool(x) for x in (args.resume, args.pilot, args.trial_run)) > 1:
-        parser.error("Choose only one of --trial-run, --pilot and --resume")
+    if sum(bool(x) for x in (args.resume, args.pilot, args.trial_run,
+                             args.extra_training, args.final_eval)) > 1:
+        parser.error("Choose only one of --trial-run, --pilot, --extra-training, --final-eval and --resume")
     if args.trial_run and args.block != "all":
         parser.error("--trial-run is a fixed 3-trial sequence; do not combine with --block")
     if args.dry_run:
-        plan = build_trial_run_plan() if args.trial_run else build_plan(pilot=args.pilot)
+        plan = (build_trial_run_plan() if args.trial_run else
+                build_extra_plan() if args.extra_training else
+                build_final_eval_plan() if args.final_eval else
+                build_plan(pilot=args.pilot))
         print(json.dumps(plan_summary(plan), indent=2))
         print("First eight conditions:")
         for p in plan[:8]:
             print(p["trial_id"], short_description(p), "train/test:", p["split"])
-        print("All steady trials grouped first:", [p["phase"] for p in plan[:36]] == ["single_steady"]*36 if not (args.pilot or args.trial_run) else "test mode")
+        print("All steady trials grouped first:", [p["phase"] for p in plan[:36]] == ["single_steady"]*36
+              if not (args.pilot or args.trial_run or args.final_eval) else "special mode")
         return
     try:
         import tkinter as tk
